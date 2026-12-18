@@ -1,0 +1,6 @@
+label,pred_Agreeableness,pred_Conscientiousness,pred_Extraversion,pred_Neuroticism,pred_Openness
+true_Agreeableness,37,0,0,0,0
+true_Conscientiousness,0,37,0,0,0
+true_Extraversion,2,0,36,0,0
+true_Neuroticism,0,0,0,38,0
+true_Openness,0,1,0,1,37

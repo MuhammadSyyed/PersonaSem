@@ -1,0 +1,10 @@
+{
+  "model_name": "sentence-transformers/all-mpnet-base-v2",
+  "embedding_dim": 768,
+  "normalize_embeddings": true,
+  "frozen_encoder": true,
+  "shape": [
+    1250,
+    768
+  ]
+}

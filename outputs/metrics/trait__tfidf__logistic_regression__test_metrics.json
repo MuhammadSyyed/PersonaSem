@@ -1,0 +1,11 @@
+{
+  "task": "trait",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "artifact": "artifacts/trait/tfidf_logistic_regression.joblib",
+  "accuracy": 0.9629629629629629,
+  "macro_precision": 0.9632703553756186,
+  "macro_recall": 0.9632855527592371,
+  "macro_f1": 0.9629408410461042,
+  "val_macro_f1_selected": 0.9518492545860966
+}

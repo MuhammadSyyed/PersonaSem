@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Gemini",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.656,
+  "macro_precision": 0.6813536186832457,
+  "macro_recall": 0.656,
+  "macro_f1": 0.6455663471575345,
+  "mae": 0.52,
+  "qwk": 0.7556325823223571
+}

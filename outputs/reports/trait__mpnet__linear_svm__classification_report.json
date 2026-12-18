@@ -1,0 +1,45 @@
+{
+  "Agreeableness": {
+    "precision": 0.9487179487179487,
+    "recall": 1.0,
+    "f1-score": 0.9736842105263158,
+    "support": 37.0
+  },
+  "Conscientiousness": {
+    "precision": 0.9736842105263158,
+    "recall": 1.0,
+    "f1-score": 0.9866666666666667,
+    "support": 37.0
+  },
+  "Extraversion": {
+    "precision": 1.0,
+    "recall": 0.9473684210526315,
+    "f1-score": 0.972972972972973,
+    "support": 38.0
+  },
+  "Neuroticism": {
+    "precision": 0.9743589743589743,
+    "recall": 1.0,
+    "f1-score": 0.987012987012987,
+    "support": 38.0
+  },
+  "Openness": {
+    "precision": 1.0,
+    "recall": 0.9487179487179487,
+    "f1-score": 0.9736842105263158,
+    "support": 39.0
+  },
+  "accuracy": 0.9788359788359788,
+  "macro avg": {
+    "precision": 0.9793522267206477,
+    "recall": 0.979217273954116,
+    "f1-score": 0.9788042095410516,
+    "support": 189.0
+  },
+  "weighted avg": {
+    "precision": 0.9796535498289884,
+    "recall": 0.9788359788359788,
+    "f1-score": 0.9787626092387999,
+    "support": 189.0
+  }
+}

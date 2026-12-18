@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "method": "classification",
+  "artifact": "artifacts/intensity/tfidf_logistic_regression.joblib",
+  "accuracy": 0.6931216931216931,
+  "macro_precision": 0.6958249641319944,
+  "macro_recall": 0.6938766701924597,
+  "macro_f1": 0.6936052098875057,
+  "mae": 0.47619047619047616,
+  "qwk": 0.7603615640508262
+}

@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Claude",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.8,
+  "macro_precision": 0.8078855052992985,
+  "macro_recall": 0.8,
+  "macro_f1": 0.8001315933918022,
+  "mae": 0.216,
+  "qwk": 0.9305263157894736
+}

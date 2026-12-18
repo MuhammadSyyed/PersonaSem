@@ -1,0 +1,43 @@
+{
+  "random_seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "stratify": "trait|level",
+  "group_column": "description",
+  "n_rows": 1250,
+  "n_desc_groups": 1249,
+  "counts": {
+    "train": 873,
+    "test": 189,
+    "val": 188
+  },
+  "sources": [
+    "ChatGPT",
+    "Claude",
+    "Copilot",
+    "Deepseek",
+    "Gemini",
+    "Grok",
+    "KimiK2",
+    "LeChat",
+    "MetaAI",
+    "Perplexity"
+  ],
+  "trait_classes": [
+    "Agreeableness",
+    "Conscientiousness",
+    "Extraversion",
+    "Neuroticism",
+    "Openness"
+  ],
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

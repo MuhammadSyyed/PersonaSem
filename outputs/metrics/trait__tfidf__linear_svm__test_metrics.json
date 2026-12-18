@@ -1,0 +1,11 @@
+{
+  "task": "trait",
+  "representation": "tfidf",
+  "model": "linear_svm",
+  "artifact": "artifacts/trait/tfidf_linear_svm.joblib",
+  "accuracy": 0.9629629629629629,
+  "macro_precision": 0.9632630606314818,
+  "macro_recall": 0.9631505999927052,
+  "macro_f1": 0.9628680016048436,
+  "val_macro_f1_selected": 0.9623595459211897
+}

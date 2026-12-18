@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Deepseek",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.68,
+  "macro_precision": 0.6788095238095238,
+  "macro_recall": 0.68,
+  "macro_f1": 0.6772735339194966,
+  "mae": 0.568,
+  "qwk": 0.6545454545454545
+}

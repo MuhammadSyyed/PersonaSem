@@ -1,0 +1,10 @@
+{
+  "held_out_source": "MetaAI",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "trait",
+  "accuracy": 0.92,
+  "macro_precision": 0.9236011396011395,
+  "macro_recall": 0.9199999999999999,
+  "macro_f1": 0.9200023608105449
+}

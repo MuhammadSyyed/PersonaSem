@@ -1,0 +1,11 @@
+{
+  "task": "trait",
+  "representation": "mpnet",
+  "model": "xgboost",
+  "artifact": "artifacts/trait/mpnet_xgboost.joblib",
+  "accuracy": 0.9629629629629629,
+  "macro_precision": 0.9646910364497014,
+  "macro_recall": 0.9636904110588322,
+  "macro_f1": 0.9627789937090586,
+  "val_macro_f1_selected": 0.9521907903277766
+}

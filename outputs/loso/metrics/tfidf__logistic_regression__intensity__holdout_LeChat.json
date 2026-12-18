@@ -1,0 +1,12 @@
+{
+  "held_out_source": "LeChat",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.704,
+  "macro_precision": 0.7217513092193399,
+  "macro_recall": 0.704,
+  "macro_f1": 0.70168900564664,
+  "mae": 0.472,
+  "qwk": 0.7109207708779444
+}

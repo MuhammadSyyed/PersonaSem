@@ -1,0 +1,44 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F7F8F6"
+secondaryBackgroundColor = "#EEF2EF"
+textColor = "#1C2B2A"
+linkColor = "#0F766E"
+borderColor = "#D5DDD8"
+font = "Source Sans 3:https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#0F766E", "#B45309", "#1D4E89", "#9F1239", "#4D7C0F", "#7C3AED", "#0E7490"]
+chartSequentialColors = ["#ECFDF5", "#D1FAE5", "#A7F3D0", "#6EE7B7", "#34D399", "#10B981", "#059669", "#047857", "#065F46", "#064E3B"]
+dataframeHeaderBackgroundColor = "#E7EEEA"
+dataframeHeaderTextColor = "#1C2B2A"
+dataframeBorderColor = "#D5DDD8"
+headingFontSizes = ["2rem", "1.45rem", "1.15rem", "1rem", "0.9rem", "0.85rem"]
+headingFontWeights = [650, 600, 600, 550, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 650
+
+[theme.sidebar]
+backgroundColor = "#143532"
+secondaryBackgroundColor = "#1C4541"
+textColor = "#F3F7F5"
+linkColor = "#5EEAD4"
+borderColor = "#2A5A55"
+primaryColor = "#2DD4BF"
+codeBackgroundColor = "#1C4541"
+codeTextColor = "#F3F7F5"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

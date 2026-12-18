@@ -1,0 +1,89 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit secrets (keep .streamlit/config.toml tracked)
+.streamlit/secrets.toml
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Hugging Face / model download caches (local only)
+.cache/huggingface/
+~/.cache/huggingface/
+*.hf_cache/
+
+# Torch / ML temp
+*.ckpt
+lightning_logs/
+wandb/
+runs/
+mlruns/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Logs / local temp
+*.log
+tmp/
+temp/
+.TemporaryItems/

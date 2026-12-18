@@ -1,0 +1,12 @@
+{
+  "held_out_source": "KimiK2",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.656,
+  "macro_precision": 0.6738919761452968,
+  "macro_recall": 0.656,
+  "macro_f1": 0.6469635627530363,
+  "mae": 0.52,
+  "qwk": 0.7605118829981719
+}

@@ -1,0 +1,11 @@
+{
+  "task": "trait",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "artifact": "artifacts/trait/mpnet_logistic_regression.joblib",
+  "accuracy": 0.9788359788359788,
+  "macro_precision": 0.9793522267206477,
+  "macro_recall": 0.979217273954116,
+  "macro_f1": 0.9788042095410516,
+  "val_macro_f1_selected": 0.9684490879715433
+}

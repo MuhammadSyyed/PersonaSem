@@ -1,0 +1,28 @@
+{
+  "random_seed": 42,
+  "dataset_path": "data/bigfive_dataset.csv",
+  "mpnet_model": "sentence-transformers/all-mpnet-base-v2",
+  "representations": [
+    "tfidf",
+    "mpnet_all_mpnet_base_v2"
+  ],
+  "classifiers_planned": [
+    "logistic_regression",
+    "linear_svm",
+    "xgboost"
+  ],
+  "tasks": [
+    "trait_classification",
+    "intensity_prediction"
+  ],
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "leakage_control": "identical descriptions share desc_group and therefore the same split",
+  "paths": {
+    "outputs": "outputs",
+    "artifacts": "artifacts"
+  }
+}

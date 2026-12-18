@@ -1,0 +1,12 @@
+{
+  "held_out_source": "ChatGPT",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.744,
+  "macro_precision": 0.7758002645502646,
+  "macro_recall": 0.744,
+  "macro_f1": 0.7456171288665567,
+  "mae": 0.272,
+  "qwk": 0.9122807017543859
+}

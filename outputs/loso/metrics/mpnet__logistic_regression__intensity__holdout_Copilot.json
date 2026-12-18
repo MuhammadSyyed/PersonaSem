@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Copilot",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.704,
+  "macro_precision": 0.7068148617998693,
+  "macro_recall": 0.704,
+  "macro_f1": 0.704026054866391,
+  "mae": 0.44,
+  "qwk": 0.7810650887573964
+}

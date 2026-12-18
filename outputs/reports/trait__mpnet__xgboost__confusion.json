@@ -1,0 +1,46 @@
+{
+  "labels": [
+    "Agreeableness",
+    "Conscientiousness",
+    "Extraversion",
+    "Neuroticism",
+    "Openness"
+  ],
+  "matrix": [
+    [
+      36,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      37,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      37,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      38,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      1,
+      34
+    ]
+  ]
+}

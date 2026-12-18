@@ -1,0 +1,6 @@
+risk_id,risk,category,likelihood,impact,risk_score,risk_level,mitigation,status,rmf_function
+R1,Misinterpretation as real personality assessment,Use / misuse,3,5,15,High,"Disclaimers, prohibited-use list, and model card in the app.",Mitigated,GOVERN / MANAGE
+R2,Poor generalization to unseen LLM sources,Performance,4,4,16,High,LOSO eval across 10 sources; track per-source metrics.,Monitoring,MEASURE / MANAGE
+R3,Incorrect intensity classification,Performance,3,3,9,Moderate,CORAL ordinal head; check confusion matrices for adjacent errors.,Mitigated,MEASURE / MANAGE
+R4,Overconfidence in model outputs,Human factors,3,4,12,High,Show probs only when the model returns them; flag low-confidence cases.,Mitigated,MAP / MANAGE
+R5,Data leakage across train/val/test,Data integrity,2,5,10,High,Identical descriptions share desc_group and stay in the same split.,Mitigated,MAP / MEASURE

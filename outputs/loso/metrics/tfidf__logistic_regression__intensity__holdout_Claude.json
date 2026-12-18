@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Claude",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.76,
+  "macro_precision": 0.7632442396313364,
+  "macro_recall": 0.76,
+  "macro_f1": 0.7535281078880673,
+  "mae": 0.392,
+  "qwk": 0.7797270955165692
+}

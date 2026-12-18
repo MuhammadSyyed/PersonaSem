@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Claude",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.744,
+  "macro_precision": 0.7536899498968463,
+  "macro_recall": 0.744,
+  "macro_f1": 0.7384821866175917,
+  "mae": 0.408,
+  "qwk": 0.7866927592954991
+}

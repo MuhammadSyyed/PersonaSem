@@ -1,0 +1,1251 @@
+trait,level,description,source
+Agreeableness,1,Tends to be skeptical of others and prioritizes personal interests over harmony.,ChatGPT
+Agreeableness,1,"Displays a direct, blunt communication style with little concern for social smoothness.",ChatGPT
+Agreeableness,1,Prefers independence and may come across as competitive or guarded.,ChatGPT
+Agreeableness,1,Shows limited empathy and often questions others' motives.,ChatGPT
+Agreeableness,1,Focuses on personal needs rather than cooperation or compromise.,ChatGPT
+Agreeableness,1,Tends to be skeptical of others' motives and often prioritizes self-interest over cooperation.,Claude
+Agreeableness,1,Shows little concern for others' feelings and may be direct or blunt to the point of seeming callous.,Claude
+Agreeableness,1,Frequently challenges or opposes others' ideas and shows minimal interest in accommodating different viewpoints.,Claude
+Agreeableness,1,"Demonstrates competitive rather than collaborative tendencies, often putting personal goals above group harmony.",Claude
+Agreeableness,1,Rarely offers help or sympathy unprompted and may appear indifferent to others' difficulties or emotions.,Claude
+Agreeableness,1,Often skeptical and critical of others.,Copilot
+Agreeableness,1,Shows little concern for cooperation or harmony.,Copilot
+Agreeableness,1,Can be blunt and confrontational in interactions.,Copilot
+Agreeableness,1,Prioritizes self-interest over group needs.,Copilot
+Agreeableness,1,Rarely shows empathy or compassion.,Copilot
+Agreeableness,1,"Tends to be skeptical, competitive, and willing to put self-interest above group harmony.",Deepseek
+Agreeableness,1,Prioritizes directness and winning arguments over sparing others' feelings or compromising.,Deepseek
+Agreeableness,1,Sees the world in competitive terms and is not easily swayed by appeals to sympathy or fairness.,Deepseek
+Agreeableness,1,"Guarded in trust and quick to challenge others' motives, preferring independence over cooperation.",Deepseek
+Agreeableness,1,"Values toughness and realism, often viewing excessive kindness as a form of weakness.",Deepseek
+Agreeableness,1,"Highly skeptical and cynical, always distrusting the intentions of others.",Gemini
+Agreeableness,1,"Is competitive, antagonistic, and often expresses hostility toward others.",Gemini
+Agreeableness,1,Finds it very difficult to empathize and is generally unconcerned with others' problems.,Gemini
+Agreeableness,1,"Quickly becomes argumentative and is prone to blunt, even insulting, communication.",Gemini
+Agreeableness,1,"Tends to be self-centered, demanding, and focused only on personal gain.",Gemini
+Agreeableness,1,"Frequently argues, criticizes others, and places personal interests far above group harmony.",Grok
+Agreeableness,1,Shows little empathy or concern for others' feelings and can be manipulative when it benefits them.,Grok
+Agreeableness,1,"Tends to be highly competitive, suspicious, and unwilling to compromise.",Grok
+Agreeableness,1,"Often appears cold, blunt, or even hostile in interactions with little regard for politeness.",Grok
+Agreeableness,1,Prioritizes being right over being liked and rarely feels guilt about hurting feelings.,Grok
+Agreeableness,1,"They argue to win, dismiss others' feelings, and rarely apologize even when clearly wrong.",KimiK2
+Agreeableness,1,"They interrupt coworkers, criticize harshly, and prioritize personal gain over team harmony.",KimiK2
+Agreeableness,1,"They hold long grudges, refuse favors, and see kindness as weakness to exploit.",KimiK2
+Agreeableness,1,"They mock differing opinions, manipulate people, and feel proud of being brutally honest.",KimiK2
+Agreeableness,1,"They complain loudly in restaurants, blame others for mistakes, and show little remorse for hurtful words.",KimiK2
+Agreeableness,1,"Prioritizes personal goals over others' needs, often coming across as blunt or critical.",LeChat
+Agreeableness,1,Struggles with empathy and may dismiss others' feelings or perspectives.,LeChat
+Agreeableness,1,"Prefers honesty over tact, sometimes causing conflict or offense.",LeChat
+Agreeableness,1,Rarely compromises and can be seen as stubborn or uncooperative.,LeChat
+Agreeableness,1,"Focuses on logic and efficiency, often at the expense of harmony.",LeChat
+Agreeableness,1,"Tends to be confrontational and uncooperative, often prioritizing own interests over others' needs.",MetaAI
+Agreeableness,1,"Frequently comes across as harsh or insensitive, speaking their mind without regard for others' feelings.",MetaAI
+Agreeableness,1,"Prefers to compete and win, sometimes at the expense of others, and doesn't hesitate to assert dominance.",MetaAI
+Agreeableness,1,Often skeptical of others' intentions and may come across as aloof or standoffish.,MetaAI
+Agreeableness,1,"Has a tendency to argue and disagree, valuing honesty over tact and diplomacy.",MetaAI
+Agreeableness,1,Tends to be critical and uncooperative in interactions.,Perplexity
+Agreeableness,1,Prioritizes personal goals over harmony with others.,Perplexity
+Agreeableness,1,Often skeptical or dismissive of others’ needs.,Perplexity
+Agreeableness,1,Displays competitiveness and limited empathy.,Perplexity
+Agreeableness,1,Argues readily and resists compromise.,Perplexity
+Agreeableness,2,Shows some willingness to cooperate but may resist accommodating others.,ChatGPT
+Agreeableness,2,Communicates politely at times but can appear skeptical or detached.,ChatGPT
+Agreeableness,2,Balances personal goals with occasional cooperation.,ChatGPT
+Agreeableness,2,Offers support selectively and may be slow to trust others.,ChatGPT
+Agreeableness,2,Shows modest empathy but tends to prioritize practicality.,ChatGPT
+Agreeableness,2,"Generally more task-focused than people-focused, sometimes appearing detached or unsympathetic in interactions.",Claude
+Agreeableness,2,"Shows selective cooperation, willing to work with others when it serves practical purposes or mutual interests.",Claude
+Agreeableness,2,Maintains a somewhat skeptical or questioning attitude toward others while avoiding outright hostility.,Claude
+Agreeableness,2,Can be direct and frank in communication without being particularly warm or accommodating.,Claude
+Agreeableness,2,Demonstrates moderate compassion but doesn't go out of their way to help others or avoid conflict.,Claude
+Agreeableness,2,Displays limited patience and tolerance in relationships.,Copilot
+Agreeableness,2,May cooperate but often questions others' motives.,Copilot
+Agreeableness,2,Shows occasional kindness but remains guarded.,Copilot
+Agreeableness,2,Can be competitive rather than collaborative.,Copilot
+Agreeableness,2,Offers help selectively and with hesitation.,Copilot
+Agreeableness,2,Generally practical and self-focused but capable of cooperation when it's mutually beneficial.,Deepseek
+Agreeableness,2,Can be considerate in close relationships but is less concerned with pleasing acquaintances or strangers.,Deepseek
+Agreeableness,2,"Prefers straightforward, even blunt, communication and doesn't actively seek to avoid conflict.",Deepseek
+Agreeableness,2,Willing to help others but expects reciprocation and doesn't sacrifice much without good reason.,Deepseek
+Agreeableness,2,"More skeptical than trusting, needing to see evidence of good intent before cooperating fully.",Deepseek
+Agreeableness,2,"Primarily self-interested, tending to be cautious and skeptical when dealing with people.",Gemini
+Agreeableness,2,Can be stubborn and uncooperative when a situation conflicts with personal goals.,Gemini
+Agreeableness,2,Shows limited emotional warmth and may struggle to truly understand others' feelings.,Gemini
+Agreeableness,2,"Is not openly hostile but maintains a guarded, reserved demeanor in most interactions.",Gemini
+Agreeableness,2,"Values standing up for oneself, even if it means creating minor conflict.",Gemini
+Agreeableness,2,Often puts personal goals first and can be blunt or skeptical of others' intentions.,Grok
+Agreeableness,2,Cooperates when it suits them but generally avoids excessive kindness or self-sacrifice.,Grok
+Agreeableness,2,Shows limited warmth and may come across as critical or detached in relationships.,Grok
+Agreeableness,2,Prefers straightforward honesty over sparing feelings and negotiates firmly for their interests.,Grok
+Agreeableness,2,Finds excessive niceness suspicious and values toughness over gentle compromise.,Grok
+Agreeableness,2,"They cooperate when convenient yet voice blunt opinions, help selectively, and sometimes forget to thank.",KimiK2
+Agreeableness,2,"They occasionally roll eyes at requests, finish group tasks adequately, but gripe about extra effort.",KimiK2
+Agreeableness,2,"They apologize if confronted, share resources sparingly, and compete hard even among friends.",KimiK2
+Agreeableness,2,"They speak curtly under stress, return favors inconsistently, and prioritize own schedule over others' needs.",KimiK2
+Agreeableness,2,"They tolerate differing views briefly, help with heavy lifting, yet rarely volunteer emotional support.",KimiK2
+Agreeableness,2,Occasionally considers others' feelings but prioritizes personal needs.,LeChat
+Agreeableness,2,Can be cooperative but is not always eager to please.,LeChat
+Agreeableness,2,Shows some empathy but may not go out of their way to help others.,LeChat
+Agreeableness,2,Prefers direct communication and may not always soften criticism.,LeChat
+Agreeableness,2,Willing to compromise but not always eager to do so.,LeChat
+Agreeableness,2,"Tends to prioritize own needs and desires, sometimes at the expense of others, but will compromise if necessary.",MetaAI
+Agreeableness,2,"May come across as straightforward or blunt, valuing honesty over tact, but tries to avoid conflict.",MetaAI
+Agreeableness,2,"Generally more focused on own goals and ambitions, but will occasionally show empathy and understanding.",MetaAI
+Agreeableness,2,"Can be somewhat skeptical of others, but will warm up given time and trust.",MetaAI
+Agreeableness,2,"Prefers to keep interactions brief and transactional, avoiding emotional involvement.",MetaAI
+Agreeableness,2,Sometimes cooperative but can be blunt or self-focused.,Perplexity
+Agreeableness,2,Shows basic kindness yet struggles with patience.,Perplexity
+Agreeableness,2,Values fairness but can appear guarded or tough.,Perplexity
+Agreeableness,2,Helps others selectively when it suits personal interests.,Perplexity
+Agreeableness,2,Displays occasional warmth tempered by skepticism.,Perplexity
+Agreeableness,3,Maintains generally cooperative behavior while expressing personal needs when necessary.,ChatGPT
+Agreeableness,3,Balances assertiveness with consideration for others' perspectives.,ChatGPT
+Agreeableness,3,Demonstrates average empathy and a fair-minded approach to conflicts.,ChatGPT
+Agreeableness,3,Shows moderate trust and openness in relationships.,ChatGPT
+Agreeableness,3,Adopts a diplomatic but not overly accommodating style.,ChatGPT
+Agreeableness,3,"Balances personal interests with consideration for others, neither overly selfless nor excessively self-centered.",Claude
+Agreeableness,3,Shows appropriate empathy and cooperation in most situations without being overly accommodating.,Claude
+Agreeableness,3,Can be both assertive and compassionate depending on what the situation requires.,Claude
+Agreeableness,3,Maintains friendly relations while being willing to stand firm on important matters or disagree when necessary.,Claude
+Agreeableness,3,Demonstrates reasonable trust in others while maintaining healthy boundaries and realistic expectations.,Claude
+Agreeableness,3,Balances self-interest with consideration for others.,Copilot
+Agreeableness,3,Shows moderate empathy and cooperation.,Copilot
+Agreeableness,3,Can be both assertive and accommodating depending on context.,Copilot
+Agreeableness,3,Maintains fair relationships without excessive warmth or conflict.,Copilot
+Agreeableness,3,Displays a reasonable level of trust and kindness.,Copilot
+Agreeableness,3,Generally cooperative and good-natured but will stand their ground on important issues.,Deepseek
+Agreeableness,3,Balances a desire to get along with others with a healthy concern for their own interests.,Deepseek
+Agreeableness,3,"Usually polite and willing to compromise, though not at the cost of core principles or fairness.",Deepseek
+Agreeableness,3,"Has an average level of trust, believing most people are decent but also capable of self-interest.",Deepseek
+Agreeableness,3,Avoids unnecessary conflict but will engage in debate or disagreement when it seems important.,Deepseek
+Agreeableness,3,"Is generally pleasant, friendly, and willing to cooperate in a give-and-take manner.",Gemini
+Agreeableness,3,Trusts others initially but is prepared to withdraw that trust if necessary.,Gemini
+Agreeableness,3,Shows adequate empathy and consideration for others without being overly sacrificing.,Gemini
+Agreeableness,3,Avoids conflict but is capable of asserting personal needs and boundaries.,Gemini
+Agreeableness,3,"Balances self-focus with concern for others, leading to stable relationships.",Gemini
+Agreeableness,3,Generally gets along with others and shows moderate kindness without being overly trusting.,Grok
+Agreeableness,3,Cooperates when reasonable but stands firm on important personal beliefs or needs.,Grok
+Agreeableness,3,Balances empathy with self-interest and can be both warm and assertive as needed.,Grok
+Agreeableness,3,Treats people fairly most of the time yet does not go out of their way to please everyone.,Grok
+Agreeableness,3,Shows typical levels of compassion and willingness to compromise in conflicts.,Grok
+Agreeableness,3,"They listen patiently, offer help when asked, and balance honesty with tact in conversations.",KimiK2
+Agreeableness,3,"They share credit at work, apologize sincerely, and compromise during minor disputes.",KimiK2
+Agreeableness,3,"They donate occasionally, greet neighbors kindly, and avoid gossip while asserting needs respectfully.",KimiK2
+Agreeableness,3,"They comfort upset friends, follow group decisions, and express disagreements politely without escalating conflict.",KimiK2
+Agreeableness,3,"They hold doors, return borrowed items promptly, and treat service staff with courtesy and patience.",KimiK2
+Agreeableness,3,Balances self-interest with consideration for others' needs.,LeChat
+Agreeableness,3,Generally kind and cooperative but sets boundaries when necessary.,LeChat
+Agreeableness,3,Values harmony but is not afraid to express differing opinions.,LeChat
+Agreeableness,3,"Shows empathy and is willing to help, but not at personal expense.",LeChat
+Agreeableness,3,"Can be both assertive and compassionate, depending on the situation.",LeChat
+Agreeableness,3,"Balances own needs with others', seeking mutually beneficial solutions and valuing cooperation.",MetaAI
+Agreeableness,3,"Listens actively and tries to understand different perspectives, but won't compromise on core values.",MetaAI
+Agreeableness,3,"Generally empathetic and supportive, but can be firm when necessary.",MetaAI
+Agreeableness,3,"Tends to be fairly cooperative and compromising, but may occasionally assert own needs.",MetaAI
+Agreeableness,3,"Values harmony, but isn't afraid to address conflicts in a calm and respectful manner.",MetaAI
+Agreeableness,3,Generally considerate but assertive when necessary.,Perplexity
+Agreeableness,3,Can cooperate or compete depending on the situation.,Perplexity
+Agreeableness,3,Balances personal needs with concern for others.,Perplexity
+Agreeableness,3,Shows average empathy and fairness in relationships.,Perplexity
+Agreeableness,3,Tries to be kind while maintaining independence.,Perplexity
+Agreeableness,4,Shows warmth and generosity and tends to prioritize harmonious interactions.,ChatGPT
+Agreeableness,4,Demonstrates strong empathy and a cooperative approach to resolving differences.,ChatGPT
+Agreeableness,4,"Is trusting, considerate, and compassionate toward others.",ChatGPT
+Agreeableness,4,Seeks collaboration and avoids unnecessary conflict.,ChatGPT
+Agreeableness,4,Supports others readily and values positive social relationships.,ChatGPT
+Agreeableness,4,Shows genuine concern for others' wellbeing and actively seeks to maintain harmonious relationships.,Claude
+Agreeableness,4,"Demonstrates strong empathy and compassion, often putting others' needs before personal convenience.",Claude
+Agreeableness,4,Prefers cooperation over conflict and works to find solutions that satisfy everyone involved.,Claude
+Agreeableness,4,"Typically trusts others and assumes good intentions, offering help and support readily.",Claude
+Agreeableness,4,"Communicates with warmth and kindness, making efforts to avoid hurting others' feelings.",Claude
+Agreeableness,4,Consistently cooperative and considerate of others.,Copilot
+Agreeableness,4,Shows strong empathy and compassion.,Copilot
+Agreeableness,4,Values harmony and positive relationships.,Copilot
+Agreeableness,4,Readily offers help and support.,Copilot
+Agreeableness,4,Trusts others and seeks mutual understanding.,Copilot
+Agreeableness,4,"Warm, compassionate, and genuinely concerned with the feelings and well-being of others.",Deepseek
+Agreeableness,4,"Goes out of their way to be helpful, cooperative, and to maintain harmony in groups.",Deepseek
+Agreeableness,4,Assumes people are generally trustworthy and prefers to resolve conflicts through compromise.,Deepseek
+Agreeableness,4,Dislikes confrontation and will often concede a point to avoid hurting someone or causing strife.,Deepseek
+Agreeableness,4,"Finds satisfaction in supporting and collaborating with others, putting teamwork before competition.",Deepseek
+Agreeableness,4,"Very kind, warm, and empathetic, showing genuine concern for the welfare of others.",Gemini
+Agreeableness,4,Highly trusting of others and readily assumes good intentions in people.,Gemini
+Agreeableness,4,"Is eager to cooperate and help, often putting the needs of the group first.",Gemini
+Agreeableness,4,"Conflict-averse and actively seeks harmonious, supportive relationships.",Gemini
+Agreeableness,4,"Is straightforward and honest, prioritizing truthfulness and altruistic behavior.",Gemini
+Agreeableness,4,Naturally puts others' needs alongside their own and works hard to maintain harmony.,Grok
+Agreeableness,4,"Shows strong empathy, forgiveness, and genuine concern for others' well-being.",Grok
+Agreeableness,4,"Readily compromises and avoids conflict, often placing group needs above personal gain.",Grok
+Agreeableness,4,"Appears warm, trusting, and supportive in nearly all social interactions.",Grok
+Agreeableness,4,Feels deep compassion and strives to help others even at moderate personal cost.,Grok
+Agreeableness,4,"They volunteer regularly, forgive easily, and go out of their way to help coworkers succeed.",KimiK2
+Agreeableness,4,"They mediate conflicts diplomatically, donate time and money, and remember birthdays with thoughtful gestures.",KimiK2
+Agreeableness,4,"They praise others generously, put friends' needs first, and feel uncomfortable when anyone is left out.",KimiK2
+Agreeableness,4,"They patiently tutor struggling classmates, share homemade meals, and avoid criticism even when justified.",KimiK2
+Agreeableness,4,"They choose caregiving careers, give up seats gladly, and apologize first to restore harmony quickly.",KimiK2
+Agreeableness,4,"Highly empathetic, kind, and eager to help others.",LeChat
+Agreeableness,4,Prioritizes harmony and avoids conflict whenever possible.,LeChat
+Agreeableness,4,Enjoys cooperating and is often seen as trustworthy and supportive.,LeChat
+Agreeableness,4,Values relationships and goes out of their way to be considerate.,LeChat
+Agreeableness,4,Prefers collaboration and is quick to forgive and understand others.,LeChat
+Agreeableness,4,"Prioritizes others' needs and feelings, often putting their own aside to help and support.",MetaAI
+Agreeableness,4,"Tends to be highly cooperative and accommodating, seeking to build consensus and maintain harmony.",MetaAI
+Agreeableness,4,"Very empathetic and understanding, often going out of their way to help others.",MetaAI
+Agreeableness,4,"Values relationships and social harmony, often prioritizing these over personal goals or ambitions.",MetaAI
+Agreeableness,4,"Generally warm and compassionate, creating a welcoming and supportive environment.",MetaAI
+Agreeableness,4,"Warm, cooperative, and respectful in most interactions.",Perplexity
+Agreeableness,4,Values harmony and gets along easily with others.,Perplexity
+Agreeableness,4,Listens empathetically and avoids unnecessary conflict.,Perplexity
+Agreeableness,4,Shows compassion and a strong sense of fairness.,Perplexity
+Agreeableness,4,Acts with genuine kindness and trust in others.,Perplexity
+Agreeableness,5,Consistently prioritizes others' needs and strives for harmony in every interaction.,ChatGPT
+Agreeableness,5,Shows exceptional empathy and compassion with a strong inclination to help.,ChatGPT
+Agreeableness,5,Avoids conflict and readily sacrifices personal interests for group wellbeing.,ChatGPT
+Agreeableness,5,Maintains deep trust in others and approaches relationships with profound kindness.,ChatGPT
+Agreeableness,5,"Displays an extremely cooperative, gentle, and supportive nature.",ChatGPT
+Agreeableness,5,"Exceptionally compassionate and altruistic, consistently prioritizing others' needs and happiness.",Claude
+Agreeableness,5,"Shows remarkable empathy and understanding, going to great lengths to help and support others.",Claude
+Agreeableness,5,Actively avoids conflict and strives to maintain peace and harmony in all relationships at nearly any cost.,Claude
+Agreeableness,5,"Demonstrates unwavering trust and forgiveness, seeing the best in people even when repeatedly disappointed.",Claude
+Agreeableness,5,"Exhibits profound generosity and selflessness, often sacrificing personal interests for the benefit of others.",Claude
+Agreeableness,5,Extremely compassionate and selfless in relationships.,Copilot
+Agreeableness,5,Highly trusting and forgiving of others.,Copilot
+Agreeableness,5,Prioritizes others' needs over personal interests.,Copilot
+Agreeableness,5,Exhibits exceptional kindness and generosity.,Copilot
+Agreeableness,5,Strives for harmony at all costs.,Copilot
+Agreeableness,5,"Exceptionally altruistic, trusting, and modest, prioritizing others' needs above their own.",Deepseek
+Agreeableness,5,"Finds it almost impossible to be confrontational or skeptical, radiating warmth and empathy.",Deepseek
+Agreeableness,5,Deeply believes in the fundamental goodness of people and strives for universal harmony and cooperation.,Deepseek
+Agreeableness,5,Will sacrifice personal interests and endure unfairness to avoid conflict or help someone in need.,Deepseek
+Agreeableness,5,"Motivated primarily by compassion and a desire to nurture, often to the point of self-neglect.",Deepseek
+Agreeableness,5,"Extremely altruistic, compassionate, and unconditionally gentle toward everyone.",Gemini
+Agreeableness,5,"Overly trusting and compliant, often to the point of being easily taken advantage of.",Gemini
+Agreeableness,5,Consistently sacrifices personal needs and views to maintain peace and harmony.,Gemini
+Agreeableness,5,Possesses a highly tender-minded and optimistic view of human nature.,Gemini
+Agreeableness,5,Is almost incapable of saying no or engaging in any form of confrontation.,Gemini
+Agreeableness,5,Almost always places others' happiness above their own and avoids conflict at any cost.,Grok
+Agreeableness,5,"Shows extreme compassion, selflessness, and trust to the point of appearing saintly.",Grok
+Agreeableness,5,"Forgives easily, never criticizes, and sacrifices personal needs constantly for others.",Grok
+Agreeableness,5,"Radiates warmth and altruism, often letting others take advantage without complaint.",Grok
+Agreeableness,5,Feels profound empathy for everyone and strives endlessly for universal kindness and harmony.,Grok
+Agreeableness,5,"They forgive repeat offenders instantly, donate organs, and feel guilty saying no to any request.",KimiK2
+Agreeableness,5,"They let others take advantage, shower everyone with gifts, and sacrifice personal goals to please people.",KimiK2
+Agreeableness,5,"They avoid all criticism, trust unconditionally, and neglect self-care to serve strangers and friends alike.",KimiK2
+Agreeableness,5,"They apologize when others wrong them, refuse to hold grudges, and prioritize harmony over truth or fairness.",KimiK2
+Agreeableness,5,"They volunteer nightly at shelters, give away possessions, and feel personal pain when anyone else suffers.",KimiK2
+Agreeableness,5,"Extremely compassionate, selfless, and eager to please others.",LeChat
+Agreeableness,5,Avoids conflict at all costs and always puts others' needs first.,LeChat
+Agreeableness,5,"Highly trusting and forgiving, often to a fault.",LeChat
+Agreeableness,5,"Rarely asserts personal needs, focusing instead on the well-being of others.",LeChat
+Agreeableness,5,Seeks to create harmony and is deeply attuned to others' emotions.,LeChat
+Agreeableness,5,"Exceptionally kind and compassionate, often putting others' needs before their own.",MetaAI
+Agreeableness,5,"Goes out of their way to help and support others, sometimes at great personal cost.",MetaAI
+Agreeableness,5,"Creates a highly supportive and nurturing environment, prioritizing others' well-being and happiness.",MetaAI
+Agreeableness,5,"Tends to be overly selfless and accommodating, sometimes neglecting own needs and desires.",MetaAI
+Agreeableness,5,"Values harmony and cooperation above all, often sacrificing own interests for the greater good.",MetaAI
+Agreeableness,5,"Deeply compassionate, altruistic, and cooperative.",Perplexity
+Agreeableness,5,Consistently prioritizes others’ needs over personal gain.,Perplexity
+Agreeableness,5,"Radiates warmth, trust, and selfless concern for people.",Perplexity
+Agreeableness,5,Avoids conflict and seeks to maintain harmony at all costs.,Perplexity
+Agreeableness,5,Empathizes deeply and easily connects with others’ feelings.,Perplexity
+Conscientiousness,1,Struggles with organization and tends to procrastinate or overlook details.,ChatGPT
+Conscientiousness,1,Acts spontaneously and often without planning or follow-through.,ChatGPT
+Conscientiousness,1,Finds it difficult to maintain routines or long-term commitments.,ChatGPT
+Conscientiousness,1,Shows minimal interest in structure or goal-oriented tasks.,ChatGPT
+Conscientiousness,1,Often leaves tasks unfinished and struggles to stay focused.,ChatGPT
+Conscientiousness,1,"Tends to be disorganized and spontaneous, often leaving tasks unfinished or addressing them at the last minute.",Claude
+Conscientiousness,1,"Shows little concern for schedules or planning, preferring to go with the flow rather than structure activities.",Claude
+Conscientiousness,1,Frequently overlooks details and may struggle with following through on commitments or obligations.,Claude
+Conscientiousness,1,Finds strict routines and careful planning unnecessarily restrictive and prefers flexibility over discipline.,Claude
+Conscientiousness,1,Often acts impulsively without much forethought about consequences or long-term goals.,Claude
+Conscientiousness,1,Often disorganized and careless with responsibilities.,Copilot
+Conscientiousness,1,Shows little regard for planning or deadlines.,Copilot
+Conscientiousness,1,Struggles to maintain focus and consistency.,Copilot
+Conscientiousness,1,Avoids structured routines and commitments.,Copilot
+Conscientiousness,1,Rarely sets or follows through on goals.,Copilot
+Conscientiousness,1,"Tends to be spontaneous and disorganized, with little focus on long-term plans or details.",Deepseek
+Conscientiousness,1,Often procrastinates and prefers improvisation over careful preparation or scheduling.,Deepseek
+Conscientiousness,1,Finds strict routines and meticulous order frustrating and unnecessary.,Deepseek
+Conscientiousness,1,Goals and deadlines are often secondary to immediate interests or relaxation.,Deepseek
+Conscientiousness,1,"Prioritizes flexibility and freedom over reliability, structure, or precision.",Deepseek
+Conscientiousness,1,"Shows little to no organization, planning, or follow-through, often acting impulsively.",Gemini
+Conscientiousness,1,"Highly disorganized and careless, rarely paying attention to details or fulfilling duties.",Gemini
+Conscientiousness,1,Demonstrates very low self-discipline and frequently procrastinates on important tasks.,Gemini
+Conscientiousness,1,"Lacks specific goals and tends to be unreliable, missing deadlines and appointments.",Gemini
+Conscientiousness,1,"Prefers spontaneity and minimal structure, often resulting in chaos and missed opportunities.",Gemini
+Conscientiousness,1,Frequently misses deadlines and leaves tasks unfinished with little sense of obligation.,Grok
+Conscientiousness,1,"Tends to be highly disorganized, impulsive, and careless about details or rules.",Grok
+Conscientiousness,1,Prefers to avoid planning and often acts without considering long-term consequences.,Grok
+Conscientiousness,1,Shows very little self-discipline and struggles to maintain order in work or personal spaces.,Grok
+Conscientiousness,1,Rarely feels guilty about procrastination or neglecting responsibilities.,Grok
+Conscientiousness,1,"They often miss deadlines, misplace belongings, and make spontaneous decisions without planning ahead.",KimiK2
+Conscientiousness,1,"They start tasks late, leave projects unfinished, and feel overwhelmed by detailed instructions or long-term goals.",KimiK2
+Conscientiousness,1,"They dislike schedules, rarely check work for errors, and prioritize immediate fun over responsibilities.",KimiK2
+Conscientiousness,1,"They change jobs frequently, forget appointments, and struggle to save money or follow through on promises.",KimiK2
+Conscientiousness,1,"They keep a messy workspace, act on impulse, and often need reminders to complete routine chores.",KimiK2
+Conscientiousness,1,"Struggles with organization and follow-through, often acting impulsively.",LeChat
+Conscientiousness,1,"Dislikes structure and deadlines, preferring spontaneity over planning.",LeChat
+Conscientiousness,1,Frequently forgets commitments and has difficulty maintaining order.,LeChat
+Conscientiousness,1,Tends to be unreliable in meeting obligations or sticking to schedules.,LeChat
+Conscientiousness,1,Avoids detailed work and prefers to go with the flow.,LeChat
+Conscientiousness,1,"Tends to be very disorganized and often neglects responsibilities, struggling to accomplish tasks without external structure or motivation.",MetaAI
+Conscientiousness,1,"Frequently forgets appointments and deadlines, and has a tendency to procrastinate, often leading to difficulties in personal and professional life.",MetaAI
+Conscientiousness,1,"Has a hard time planning and sticking to schedules, often feeling overwhelmed and stuck in a cycle of disorganization.",MetaAI
+Conscientiousness,1,"Struggles with self-discipline and impulse control, often leading to missed deadlines and unfulfilled obligations.",MetaAI
+Conscientiousness,1,"Tends to be spontaneous and flexible, but often at the cost of neglecting important responsibilities and commitments.",MetaAI
+Conscientiousness,1,Often disorganized and struggles with planning or reliability.,Perplexity
+Conscientiousness,1,Acts impulsively and rarely follows through on tasks.,Perplexity
+Conscientiousness,1,Shows little attention to detail or responsibility.,Perplexity
+Conscientiousness,1,Has difficulty maintaining focus or meeting commitments.,Perplexity
+Conscientiousness,1,Prefers spontaneity over structure or discipline.,Perplexity
+Conscientiousness,2,Shows some effort toward organization but may still struggle with consistency.,ChatGPT
+Conscientiousness,2,Tries to meet responsibilities but may need reminders or support to stay on track.,ChatGPT
+Conscientiousness,2,Demonstrates basic planning skills but may become easily distracted.,ChatGPT
+Conscientiousness,2,Attempts to maintain order but often prioritizes convenience over structure.,ChatGPT
+Conscientiousness,2,Completes tasks inconsistently and may rely on external pressure.,ChatGPT
+Conscientiousness,2,Shows some organizational habits but may struggle with consistency in completing tasks thoroughly.,Claude
+Conscientiousness,2,Maintains basic reliability while occasionally missing deadlines or overlooking important details.,Claude
+Conscientiousness,2,Can follow through on commitments when motivated but may need external reminders or structure.,Claude
+Conscientiousness,2,"Demonstrates sporadic planning and organization, effective in some areas but inconsistent in others.",Claude
+Conscientiousness,2,Generally meets expectations but prefers flexibility over rigid structure or detailed preparation.,Claude
+Conscientiousness,2,Shows some effort but often lacks discipline.,Copilot
+Conscientiousness,2,May complete tasks but struggles with consistency.,Copilot
+Conscientiousness,2,Prefers flexibility over strict organization.,Copilot
+Conscientiousness,2,Can be reliable at times but easily distracted.,Copilot
+Conscientiousness,2,Has limited motivation for long-term goals.,Copilot
+Conscientiousness,2,"Somewhat casual about organization and deadlines, but can follow through on important tasks.",Deepseek
+Conscientiousness,2,May have a loose plan but is easily diverted by more appealing or immediate opportunities.,Deepseek
+Conscientiousness,2,"Works in bursts of effort rather than maintaining steady, disciplined progress.",Deepseek
+Conscientiousness,2,Sees the value in being reliable but doesn't always manage to meet that standard.,Deepseek
+Conscientiousness,2,"Prefers a laid-back approach, organizing only when the situation clearly demands it.",Deepseek
+Conscientiousness,2,"Struggles with organization and self-discipline, requiring frequent external motivation.",Gemini
+Conscientiousness,2,Tends to be a procrastinator and may only complete tasks when faced with an urgent deadline.,Gemini
+Conscientiousness,2,"Planning is minimal and inconsistent, leading to some avoidable errors and delays.",Gemini
+Conscientiousness,2,Can be somewhat unreliable and may overlook small but important details.,Gemini
+Conscientiousness,2,"Prefers a relaxed, flexible schedule and generally avoids overly demanding responsibilities.",Gemini
+Conscientiousness,2,Often procrastinates and needs external reminders to complete tasks on time.,Grok
+Conscientiousness,2,Keeps only basic organization and sometimes overlooks important details or commitments.,Grok
+Conscientiousness,2,Prefers flexibility over strict schedules and can appear somewhat careless to others.,Grok
+Conscientiousness,2,Shows moderate self-discipline but easily gets distracted from long-term goals.,Grok
+Conscientiousness,2,Tends to prioritize immediate enjoyment over thorough preparation or follow-through.,Grok
+Conscientiousness,2,They occasionally make to-do lists yet still procrastinate on bigger tasks or detailed paperwork.,KimiK2
+Conscientiousness,2,They meet important deadlines but rush at the last minute and sometimes overlook minor typos or logistics.,KimiK2
+Conscientiousness,2,"They tidy up when expecting guests, follow recipes with a few substitutions, and pay bills close to due dates.",KimiK2
+Conscientiousness,2,They hold a steady job yet arrive within a flexible window and save money only when reminded.,KimiK2
+Conscientiousness,2,"They balance work and leisure, finish priority projects, but leave some emails or chores pending.",KimiK2
+Conscientiousness,2,Occasionally plans ahead but often procrastinates or leaves tasks unfinished.,LeChat
+Conscientiousness,2,Can be organized when necessary but generally prefers flexibility over structure.,LeChat
+Conscientiousness,2,Meets some deadlines but may cut corners or rush through work.,LeChat
+Conscientiousness,2,Shows some responsibility but is not always dependable.,LeChat
+Conscientiousness,2,Enjoys spontaneity but recognizes the need for some order.,LeChat
+Conscientiousness,2,"Tends to be somewhat disorganized and often struggles with time management, but is developing strategies to improve productivity.",MetaAI
+Conscientiousness,2,"May forget appointments or deadlines, but usually manages to complete tasks at the last minute with some effort.",MetaAI
+Conscientiousness,2,"Has some difficulty planning and prioritizing tasks, but is learning to stay on track with gentle reminders and external support.",MetaAI
+Conscientiousness,2,"Struggles with self-discipline, but makes an effort to stay organized and focused, especially when motivated by important goals.",MetaAI
+Conscientiousness,2,"Tends to be a bit scattered and may procrastinate, but usually manages to complete tasks with some stress and effort.",MetaAI
+Conscientiousness,2,Displays some organization but may overlook deadlines or details.,Perplexity
+Conscientiousness,2,Attempts to plan yet often struggles with consistency.,Perplexity
+Conscientiousness,2,Can be responsible with guidance but tends to lose focus easily.,Perplexity
+Conscientiousness,2,Tries to meet obligations but may lack sustained motivation.,Perplexity
+Conscientiousness,2,Shows partial discipline with occasional lapses in effort.,Perplexity
+Conscientiousness,3,Shows average reliability and generally meets obligations with reasonable effort.,ChatGPT
+Conscientiousness,3,Balances planning with flexibility and adapts as needed.,ChatGPT
+Conscientiousness,3,Maintains moderate organization and focus in daily tasks.,ChatGPT
+Conscientiousness,3,Works steadily when motivated but may not always go above expectations.,ChatGPT
+Conscientiousness,3,Demonstrates a practical approach to goals with occasional lapses in consistency.,ChatGPT
+Conscientiousness,3,"Balances structure with flexibility, being organized when necessary while remaining adaptable.",Claude
+Conscientiousness,3,Typically completes tasks on time and with reasonable attention to detail without being overly meticulous.,Claude
+Conscientiousness,3,Shows reliable work habits in important areas while being more relaxed about less critical matters.,Claude
+Conscientiousness,3,"Maintains moderate organization and planning, neither excessively rigid nor consistently careless.",Claude
+Conscientiousness,3,Demonstrates dependable but not perfectionist tendencies in personal and professional responsibilities.,Claude
+Conscientiousness,3,Balances discipline with occasional lapses in focus.,Copilot
+Conscientiousness,3,Shows moderate reliability in completing tasks.,Copilot
+Conscientiousness,3,Plans ahead but allows room for flexibility.,Copilot
+Conscientiousness,3,Can be organized but not rigidly so.,Copilot
+Conscientiousness,3,Maintains a fair level of responsibility.,Copilot
+Conscientiousness,3,"Moderately organized and reliable, balancing work responsibilities with leisure time.",Deepseek
+Conscientiousness,3,Makes plans and sets goals but can adapt or postpone them without major stress.,Deepseek
+Conscientiousness,3,"Generally meets obligations, though not always with meticulous attention to every detail.",Deepseek
+Conscientiousness,3,Has a functional system for managing tasks but isn't driven by perfectionism or extreme order.,Deepseek
+Conscientiousness,3,Values dependability and does a decent job of following through on commitments.,Deepseek
+Conscientiousness,3,Exhibits an average level of organization and is generally dependable.,Gemini
+Conscientiousness,3,Usually completes assigned tasks and duties without being overly focused on perfection.,Gemini
+Conscientiousness,3,Balances a desire for order with the ability to handle unexpected changes.,Gemini
+Conscientiousness,3,"Sets moderate, achievable goals and plans for the short-term future.",Gemini
+Conscientiousness,3,Has a reasonable degree of self-control and avoids excessive impulsivity or rigidity.,Gemini
+Conscientiousness,3,Generally meets deadlines and keeps reasonable order without being overly rigid.,Grok
+Conscientiousness,3,Completes most tasks responsibly but allows some flexibility in schedules and standards.,Grok
+Conscientiousness,3,Balances diligence with relaxation and pays attention to important details when needed.,Grok
+Conscientiousness,3,Shows average levels of self-discipline and organization in daily life.,Grok
+Conscientiousness,3,Follows through on commitments most of the time yet occasionally procrastinates.,Grok
+Conscientiousness,3,"They keep a calendar, arrive on time, and finish tasks promptly while allowing occasional relaxed moments.",KimiK2
+Conscientiousness,3,"They organize files, double-check important work, and set realistic goals without becoming rigid or perfectionistic.",KimiK2
+Conscientiousness,3,"They follow through on commitments, maintain a reasonably neat home, and plan budgets with small spontaneous treats.",KimiK2
+Conscientiousness,3,"They meet work standards reliably, prepare for meetings, and balance thoroughness with efficiency.",KimiK2
+Conscientiousness,3,"They schedule health checkups, update résumés periodically, and keep promises to friends and family.",KimiK2
+Conscientiousness,3,Balances spontaneity with a reasonable level of planning and responsibility.,LeChat
+Conscientiousness,3,Generally reliable but may occasionally miss deadlines or forget details.,LeChat
+Conscientiousness,3,Can be organized when motivated but also enjoys flexibility.,LeChat
+Conscientiousness,3,Takes commitments seriously but may not always follow through perfectly.,LeChat
+Conscientiousness,3,Prefers a mix of structure and spontaneity in daily life.,LeChat
+Conscientiousness,3,"Is fairly organized and responsible, but may occasionally forget appointments or deadlines if not reminded.",MetaAI
+Conscientiousness,3,"Manages time and tasks with moderate success, but may struggle with procrastination or feeling overwhelmed at times.",MetaAI
+Conscientiousness,3,"Tends to be fairly reliable and responsible, but may not always plan ahead or anticipate challenges.",MetaAI
+Conscientiousness,3,"Has a moderate level of self-discipline, staying focused on tasks most of the time, but may get distracted or sidetracked occasionally.",MetaAI
+Conscientiousness,3,"Balances spontaneity with responsibility, but may not always prioritize tasks effectively or manage time optimally.",MetaAI
+Conscientiousness,3,Keeps a fair balance between careful planning and flexibility.,Perplexity
+Conscientiousness,3,Usually dependable though not strictly perfectionistic.,Perplexity
+Conscientiousness,3,Maintains average organization and self-control.,Perplexity
+Conscientiousness,3,Puts steady effort into responsibilities while allowing downtime.,Perplexity
+Conscientiousness,3,Balances ambition with a relaxed approach to structure.,Perplexity
+Conscientiousness,4,Shows strong organization and a consistent commitment to goals.,ChatGPT
+Conscientiousness,4,Demonstrates discipline and follow-through in most responsibilities.,ChatGPT
+Conscientiousness,4,Approaches tasks with reliability and careful planning.,ChatGPT
+Conscientiousness,4,Values structure and tends to work diligently to meet expectations.,ChatGPT
+Conscientiousness,4,Maintains steady focus and attention to detail.,ChatGPT
+Conscientiousness,4,"Highly organized and disciplined, consistently meeting deadlines and maintaining systematic approaches.",Claude
+Conscientiousness,4,"Shows strong attention to detail and takes pride in producing thorough, high-quality work.",Claude
+Conscientiousness,4,Plans ahead carefully and follows through on commitments with exceptional reliability.,Claude
+Conscientiousness,4,Maintains well-structured routines and approaches tasks methodically with clear goals in mind.,Claude
+Conscientiousness,4,"Demonstrates strong self-discipline and perseverance, rarely leaving tasks incomplete or poorly executed.",Claude
+Conscientiousness,4,Highly reliable and goal-oriented.,Copilot
+Conscientiousness,4,Keeps tasks organized and well-planned.,Copilot
+Conscientiousness,4,Shows strong discipline and focus.,Copilot
+Conscientiousness,4,Consistently meets deadlines and commitments.,Copilot
+Conscientiousness,4,Values structure and responsibility in daily life.,Copilot
+Conscientiousness,4,"Reliably organized, goal-oriented, and diligent in completing tasks to a high standard.",Deepseek
+Conscientiousness,4,"Plans ahead carefully, values punctuality, and takes responsibilities seriously.",Deepseek
+Conscientiousness,4,Has a strong sense of duty and works systematically to achieve long-term objectives.,Deepseek
+Conscientiousness,4,Prefers a structured environment and derives satisfaction from checking items off a to-do list.,Deepseek
+Conscientiousness,4,Others see them as highly dependable and efficient in their work and personal affairs.,Deepseek
+Conscientiousness,4,"Highly organized, reliable, and committed to meeting goals and responsibilities.",Gemini
+Conscientiousness,4,Demonstrates strong self-discipline and systematically plans ahead to avoid problems.,Gemini
+Conscientiousness,4,Pays close attention to details and strives for high standards in all endeavors.,Gemini
+Conscientiousness,4,"Is very dutiful and achievement-oriented, often working diligently to succeed.",Gemini
+Conscientiousness,4,"Prefers order and structure, feeling slightly uncomfortable with unpredictability.",Gemini
+Conscientiousness,4,"Works diligently, plans carefully, and consistently meets or exceeds expectations.",Grok
+Conscientiousness,4,Maintains excellent organization and pays strong attention to detail in nearly everything.,Grok
+Conscientiousness,4,Shows high self-discipline and prefers structured routines that maximize efficiency.,Grok
+Conscientiousness,4,Rarely procrastinates and feels a strong sense of duty toward responsibilities.,Grok
+Conscientiousness,4,Takes pride in thorough preparation and reliable follow-through on commitments.,Grok
+Conscientiousness,4,"They create detailed project plans, proofread documents twice, and consistently exceed performance benchmarks.",KimiK2
+Conscientiousness,4,"They maintain organized spreadsheets, arrive early, and track long-term goals with color-coded progress charts.",KimiK2
+Conscientiousness,4,"They follow strict budgets, keep spotless homes, and volunteer for extra responsibilities at work or in the community.",KimiK2
+Conscientiousness,4,"They research best practices, refine workflows, and rarely need supervision because their work is thorough and timely.",KimiK2
+Conscientiousness,4,"They pay bills immediately, update backups regularly, and methodically develop new skills through structured courses.",KimiK2
+Conscientiousness,4,"Highly organized, reliable, and thorough in completing tasks.",LeChat
+Conscientiousness,4,"Plans ahead, sets goals, and follows through on commitments.",LeChat
+Conscientiousness,4,Takes pride in being dependable and detail-oriented.,LeChat
+Conscientiousness,4,Values discipline and works hard to meet expectations.,LeChat
+Conscientiousness,4,"Prefers order and structure, often going above and beyond in responsibilities.",LeChat
+Conscientiousness,4,"Is generally organized and responsible, planning ahead and staying on top of tasks and deadlines with ease.",MetaAI
+Conscientiousness,4,"Tends to be reliable and dependable, following through on commitments and maintaining a high level of productivity.",MetaAI
+Conscientiousness,4,"Manages time effectively, prioritizing tasks and minimizing distractions to achieve goals.",MetaAI
+Conscientiousness,4,"Is fairly self-disciplined, staying focused on tasks and avoiding procrastination most of the time.",MetaAI
+Conscientiousness,4,"Tends to be goal-oriented and driven, setting high standards and working diligently to achieve them.",MetaAI
+Conscientiousness,4,Highly organized and dependable in meeting goals.,Perplexity
+Conscientiousness,4,Plans ahead and works diligently to follow through.,Perplexity
+Conscientiousness,4,Demonstrates strong self-discipline and focus.,Perplexity
+Conscientiousness,4,Regularly sets and pursues meaningful objectives.,Perplexity
+Conscientiousness,4,"Is careful, methodical, and purpose-driven.",Perplexity
+Conscientiousness,5,Shows exceptional discipline and consistently pursues goals with precision and dedication.,ChatGPT
+Conscientiousness,5,Demonstrates high levels of organization and meticulous attention to detail.,ChatGPT
+Conscientiousness,5,Plans thoroughly and follows through reliably on all commitments.,ChatGPT
+Conscientiousness,5,Exhibits strong self-control and a relentless work ethic.,ChatGPT
+Conscientiousness,5,Maintains rigorous standards for performance and personal responsibility.,ChatGPT
+Conscientiousness,5,"Exceptionally organized and detail-oriented, maintaining meticulous standards in all aspects of life.",Claude
+Conscientiousness,5,"Shows intense dedication to goals and perfectionistic tendencies, often going above and beyond requirements.",Claude
+Conscientiousness,5,Maintains rigorous schedules and systematic approaches with unwavering consistency and self-discipline.,Claude
+Conscientiousness,5,"Demonstrates extraordinary reliability and thoroughness, rarely making errors or missing commitments.",Claude
+Conscientiousness,5,"Plans extensively for the future and executes tasks with precision, valuing order and achievement above flexibility.",Claude
+Conscientiousness,5,Extremely disciplined and perfectionistic.,Copilot
+Conscientiousness,5,Highly organized with meticulous attention to detail.,Copilot
+Conscientiousness,5,Driven by long-term goals and achievement.,Copilot
+Conscientiousness,5,Rarely deviates from plans or routines.,Copilot
+Conscientiousness,5,Exhibits exceptional reliability and responsibility.,Copilot
+Conscientiousness,5,"Exceptionally disciplined, meticulous, and driven by a need for order, achievement, and perfection.",Deepseek
+Conscientiousness,5,"Leaves nothing to chance, planning exhaustively and executing tasks with extreme precision.",Deepseek
+Conscientiousness,5,Sets and pursues ambitious long-term goals with relentless focus and unwavering self-control.,Deepseek
+Conscientiousness,5,"Thrives on structure, efficiency, and high performance, often becoming frustrated by carelessness.",Deepseek
+Conscientiousness,5,Personal and professional environments are characterized by impeccable organization and reliability.,Deepseek
+Conscientiousness,5,Is a meticulous perfectionist who demonstrates exceptional organization and preparation.,Gemini
+Conscientiousness,5,"Exhibits extremely high levels of self-discipline, always following through on commitments.",Gemini
+Conscientiousness,5,"Constantly driven by the need for achievement and maintaining a strict, rigid schedule.",Gemini
+Conscientiousness,5,"Can be perceived as overly obsessive about details, order, and work.",Gemini
+Conscientiousness,5,Routinely exceeds expectations due to intense focus and unwavering dedication.,Gemini
+Conscientiousness,5,"Obsessively organized, punctual, and driven by an extreme need for order and achievement.",Grok
+Conscientiousness,5,Plans every detail meticulously and works with relentless focus and self-discipline.,Grok
+Conscientiousness,5,"Sets extremely high standards for themselves and others, rarely tolerating carelessness.",Grok
+Conscientiousness,5,Feels intense discomfort with disorder or unfinished tasks and strives constantly for perfection.,Grok
+Conscientiousness,5,"Lives by strict schedules and rules, often appearing workaholic or overly rigid to others.",Grok
+Conscientiousness,5,"They draft meticulous five-year plans, alphabetize pantry items, and feel uneasy if every minute isn't optimized.",KimiK2
+Conscientiousness,5,"They triple-check every detail, log daily habits in spreadsheets, and relentlessly pursue flawlessness in all projects.",KimiK2
+Conscientiousness,5,"They wake before dawn for rigid routines, keep exhaustive records, and sacrifice leisure to meet self-imposed high standards.",KimiK2
+Conscientiousness,5,"They create contingency plans for unlikely events, revise work endlessly, and hold themselves and others to strict ethics.",KimiK2
+Conscientiousness,5,"They automate finances, schedule monthly reviews of life goals, and experience anxiety over minor deviations from protocol.",KimiK2
+Conscientiousness,5,"Extremely organized, meticulous, and driven to excel in all tasks.",LeChat
+Conscientiousness,5,"Always prepared, punctual, and committed to high standards.",LeChat
+Conscientiousness,5,Rarely procrastinates and takes great care in planning and execution.,LeChat
+Conscientiousness,5,Sets ambitious goals and works diligently to achieve them.,LeChat
+Conscientiousness,5,Thrives on structure and is highly self-disciplined.,LeChat
+Conscientiousness,5,"Is extremely organized and responsible, always planning ahead and staying on top of tasks and deadlines with precision.",MetaAI
+Conscientiousness,5,"Tends to be exceptionally reliable and dependable, following through on commitments and maintaining an extremely high level of productivity.",MetaAI
+Conscientiousness,5,"Manages time with exceptional efficiency, prioritizing tasks and eliminating distractions to achieve goals with ease.",MetaAI
+Conscientiousness,5,"Is extremely self-disciplined, staying focused on tasks and avoiding procrastination with remarkable consistency.",MetaAI
+Conscientiousness,5,"Tends to be a perfectionist, setting extremely high standards and working tirelessly to achieve them with precision and accuracy.",MetaAI
+Conscientiousness,5,Extremely goal-oriented and meticulous in every pursuit.,Perplexity
+Conscientiousness,5,Shows exceptional discipline and an unwavering work ethic.,Perplexity
+Conscientiousness,5,"Highly reliable, structured, and driven by achievement.",Perplexity
+Conscientiousness,5,Strives for excellence with precision and persistence.,Perplexity
+Conscientiousness,5,Maintains complete focus and control over priorities.,Perplexity
+Extraversion,1,Prefers solitude and finds social interactions draining.,ChatGPT
+Extraversion,1,Engages minimally in social activities and enjoys quiet environments.,ChatGPT
+Extraversion,1,Tends to keep thoughts and feelings private and avoids large gatherings.,ChatGPT
+Extraversion,1,Feels most comfortable in low-stimulation settings.,ChatGPT
+Extraversion,1,Shows little desire for external excitement or social engagement.,ChatGPT
+Extraversion,1,"Strongly prefers solitude and quiet environments, finding social interactions draining and overwhelming.",Claude
+Extraversion,1,"Tends to be reserved and withdrawn in groups, rarely initiating conversations or seeking social engagement.",Claude
+Extraversion,1,Feels most energized and comfortable when alone or with one close companion rather than in crowds.,Claude
+Extraversion,1,Shows minimal interest in being the center of attention and actively avoids high-stimulation social settings.,Claude
+Extraversion,1,Communicates sparingly in social situations and requires substantial alone time to recharge after interactions.,Claude
+Extraversion,1,Prefers solitude and avoids social interaction.,Copilot
+Extraversion,1,Rarely seeks excitement or stimulation.,Copilot
+Extraversion,1,Feels drained by group activities.,Copilot
+Extraversion,1,Keeps conversations minimal and private.,Copilot
+Extraversion,1,Shows little enthusiasm in social settings.,Copilot
+Extraversion,1,Strongly prefers solitude or the company of one or two close friends to social gatherings.,Deepseek
+Extraversion,1,Finds prolonged social interaction draining and requires significant alone time to recharge.,Deepseek
+Extraversion,1,"Tends to be reserved, quiet, and deliberate in social settings, often observing more than participating.",Deepseek
+Extraversion,1,"Feels most comfortable in familiar, low-stimulation environments with minimal social demands.",Deepseek
+Extraversion,1,Social energy is limited and carefully budgeted for essential interactions or deeply meaningful relationships.,Deepseek
+Extraversion,1,"Extremely reserved and quiet, preferring solitary activities over social interaction.",Gemini
+Extraversion,1,Actively avoids social gatherings and finds large groups of people draining.,Gemini
+Extraversion,1,"Is passive, cautious, and very private about personal thoughts and feelings.",Gemini
+Extraversion,1,Rarely speaks up in a group and is uncomfortable being the center of attention.,Gemini
+Extraversion,1,"Has a small, intimate social circle and gains energy from reflection and solitude.",Gemini
+Extraversion,1,Strongly prefers solitude and feels drained after even brief social interactions.,Grok
+Extraversion,1,Speaks very little in groups and avoids being the center of attention at all costs.,Grok
+Extraversion,1,Feels most comfortable alone and rarely initiates conversations or social plans.,Grok
+Extraversion,1,"Appears reserved, quiet, and introspective to the point of seeming aloof.",Grok
+Extraversion,1,Recharges completely alone and finds large gatherings overwhelming or exhausting.,Grok
+Extraversion,1,"They avoid parties, feel drained by small talk, and prefer solitary hobbies like reading or solo gaming.",KimiK2
+Extraversion,1,"They speak softly in meetings, limit social media presence, and recharge by spending quiet evenings alone.",KimiK2
+Extraversion,1,"They skip networking events, choose remote work, and communicate mostly through written messages rather than calls.",KimiK2
+Extraversion,1,"They keep a small circle of long-time friends, dislike being the center of attention, and carefully plan rare outings.",KimiK2
+Extraversion,1,"They feel exhausted after group travel, wait for others to approach them, and enjoy peaceful nature walks alone.",KimiK2
+Extraversion,1,"Prefers solitude and quiet activities, often avoiding social gatherings.",LeChat
+Extraversion,1,Feels drained by social interaction and needs significant alone time.,LeChat
+Extraversion,1,Rarely initiates conversations and is comfortable being alone.,LeChat
+Extraversion,1,Enjoys deep one-on-one interactions but avoids large groups.,LeChat
+Extraversion,1,"Finds small talk difficult and prefers meaningful, quiet activities.",LeChat
+Extraversion,1,"Prefers quiet, solo activities and may feel drained by too much social interaction.",MetaAI
+Extraversion,1,"Tends to be reserved and keeps to themselves, observing rather than participating in group conversations.",MetaAI
+Extraversion,1,Enjoys solitude and may find large gatherings or loud environments overwhelming.,MetaAI
+Extraversion,1,Is often described as introverted and may take time to warm up to new people or environments.,MetaAI
+Extraversion,1,Values alone time and may prioritize solo activities over socializing.,MetaAI
+Extraversion,1,Prefers solitude and avoids social interaction.,Perplexity
+Extraversion,1,"Quiet and reserved, seldom seeks attention.",Perplexity
+Extraversion,1,Feels drained by crowds and large gatherings.,Perplexity
+Extraversion,1,Engages minimally in social or group activities.,Perplexity
+Extraversion,1,Content with introspective and solitary pursuits.,Perplexity
+Extraversion,2,Participates in social events occasionally but generally prefers small groups.,ChatGPT
+Extraversion,2,Shows some sociability but often seeks downtime afterward.,ChatGPT
+Extraversion,2,Engages with others selectively and may feel overwhelmed by large crowds.,ChatGPT
+Extraversion,2,Enjoys conversation in comfortable settings but avoids high-energy environments.,ChatGPT
+Extraversion,2,"Displays calm, reserved behavior with occasional social enthusiasm.",ChatGPT
+Extraversion,2,Generally prefers quiet settings but can engage socially when necessary or with familiar individuals.,Claude
+Extraversion,2,Tends toward introversion while maintaining some social connections and occasionally enjoying group activities.,Claude
+Extraversion,2,Feels comfortable in small gatherings but finds large social events tiring and somewhat stressful.,Claude
+Extraversion,2,"Shows selective sociability, preferring meaningful one-on-one interactions over broad social networking.",Claude
+Extraversion,2,Participates in social situations when appropriate but doesn't actively seek them out for stimulation.,Claude
+Extraversion,2,Engages socially but prefers small groups.,Copilot
+Extraversion,2,Shows limited enthusiasm for lively events.,Copilot
+Extraversion,2,May enjoy interaction but tires quickly.,Copilot
+Extraversion,2,Keeps a quiet presence in social situations.,Copilot
+Extraversion,2,Prefers calm environments over energetic ones.,Copilot
+Extraversion,2,Enjoys socializing in small doses or in familiar settings but is not the initiator of plans.,Deepseek
+Extraversion,2,Content with a small social circle and doesn't feel a strong need to be constantly around people.,Deepseek
+Extraversion,2,"Can be sociable and engaged one-on-one but often feels overwhelmed by large, boisterous groups.",Deepseek
+Extraversion,2,Prefers listening and reflecting in conversations rather than being the center of attention.,Deepseek
+Extraversion,2,"Seeks a balance between social time and solitude, leaning toward the latter for recharging.",Deepseek
+Extraversion,2,Prefers to observe rather than participate and requires much downtime after socializing.,Gemini
+Extraversion,2,"Is generally quiet and reserved, selectively opening up only to close friends.",Gemini
+Extraversion,2,Feels somewhat anxious or inhibited in large social settings but is functional.,Gemini
+Extraversion,2,"Tends to be low-key and less assertive, rarely seeking excitement or attention.",Gemini
+Extraversion,2,"Prefers meaningful one-on-one interactions over broad, superficial socializing.",Gemini
+Extraversion,2,"Enjoys occasional company but generally prefers quieter, low-key environments.",Grok
+Extraversion,2,Speaks when necessary but rarely seeks out large parties or crowded events.,Grok
+Extraversion,2,Feels comfortable in small groups yet needs significant alone time to recharge.,Grok
+Extraversion,2,Tends to listen more than talk and avoids drawing attention to themselves.,Grok
+Extraversion,2,Maintains a small circle of friends and rarely feels bored when alone.,Grok
+Extraversion,2,"They attend close friends' gatherings yet leave early, participate in chats but rarely start conversations with strangers.",KimiK2
+Extraversion,2,"They collaborate politely at work, share occasional stories, and need downtime after moderate social interaction.",KimiK2
+Extraversion,2,"They enjoy familiar group hobbies like book clubs but feel nervous around large, noisy crowds.",KimiK2
+Extraversion,2,"They post sparingly on social media, prefer one-on-one coffee dates, and tolerate small talk without seeking it.",KimiK2
+Extraversion,2,"They speak up when knowledgeable, mingle briefly at events, then retreat to quiet corners to recharge.",KimiK2
+Extraversion,2,Enjoys some social interaction but also values alone time.,LeChat
+Extraversion,2,Can be friendly but is not the life of the party.,LeChat
+Extraversion,2,Prefers small groups and close friends over large social events.,LeChat
+Extraversion,2,Occasionally engages in social activities but is not highly energetic in groups.,LeChat
+Extraversion,2,Comfortable in social settings but does not seek them out frequently.,LeChat
+Extraversion,2,"Is generally quiet and reserved, but can engage in social interactions when necessary.",MetaAI
+Extraversion,2,"Tends to listen more than they speak, but can contribute to conversations when they have something to say.",MetaAI
+Extraversion,2,"Prefers one-on-one interactions or small group settings, rather than large crowds.",MetaAI
+Extraversion,2,"May take time to open up to new people, but can be loyal and friendly once they get to know them.",MetaAI
+Extraversion,2,"Is comfortable with alone time, but also enjoys occasional socializing.",MetaAI
+Extraversion,2,Sociable in familiar settings but generally reserved.,Perplexity
+Extraversion,2,Enjoys small groups yet avoids very outgoing behavior.,Perplexity
+Extraversion,2,Shows friendliness selectively and values quiet time.,Perplexity
+Extraversion,2,Engages modestly in conversation and social events.,Perplexity
+Extraversion,2,Warm but not especially talkative or energetic.,Perplexity
+Extraversion,3,Balances social activity with time alone and feels comfortable in most settings.,ChatGPT
+Extraversion,3,Shows moderate enthusiasm for social interaction without seeking constant engagement.,ChatGPT
+Extraversion,3,Feels at ease in both quiet and lively environments depending on mood.,ChatGPT
+Extraversion,3,Participates in social activities as opportunities arise but does not actively seek them out.,ChatGPT
+Extraversion,3,Exhibits a balanced mix of outgoing and reserved tendencies.,ChatGPT
+Extraversion,3,"Balances social engagement with alone time, finding value in both solitude and companionship.",Claude
+Extraversion,3,Feels comfortable in various social settings without being the most outgoing or the most reserved person.,Claude
+Extraversion,3,Can adapt to both quiet and lively environments depending on mood and circumstances.,Claude
+Extraversion,3,"Enjoys socializing in moderation, neither seeking constant company nor preferring prolonged isolation.",Claude
+Extraversion,3,"Demonstrates flexibility in social energy, sometimes being outgoing and other times preferring solitude.",Claude
+Extraversion,3,Balances social activity with time alone.,Copilot
+Extraversion,3,Shows moderate enthusiasm in group settings.,Copilot
+Extraversion,3,Enjoys conversation but not constant interaction.,Copilot
+Extraversion,3,Can adapt to both quiet and lively environments.,Copilot
+Extraversion,3,Maintains a moderate level of sociability.,Copilot
+Extraversion,3,Enjoys social interaction but also values and needs regular periods of quiet and privacy.,Deepseek
+Extraversion,3,"Comfortable in both social and solitary situations, adapting energy levels to the context.",Deepseek
+Extraversion,3,Has a moderate social circle and participates in group activities without needing to lead them.,Deepseek
+Extraversion,3,"Conversational style is balanced, neither overly assertive nor particularly withdrawn.",Deepseek
+Extraversion,3,Finds parties enjoyable for a while but is equally happy with a quiet evening at home.,Deepseek
+Extraversion,3,Enjoys social interaction but also values privacy and time alone to recharge.,Gemini
+Extraversion,3,Is equally comfortable working independently or as part of a team.,Gemini
+Extraversion,3,"Can be assertive when necessary, but doesn't feel the need to dominate conversations.",Gemini
+Extraversion,3,"Has a balanced temperament, neither exceptionally boisterous nor particularly subdued.",Gemini
+Extraversion,3,"Acts as an ""ambivert,"" able to draw energy from both the inner and outer worlds.",Gemini
+Extraversion,3,Enjoys socializing in moderation and can adapt to both quiet nights and lively gatherings.,Grok
+Extraversion,3,Talks comfortably in groups but also values occasional solitude for reflection.,Grok
+Extraversion,3,Balances time spent with others and time alone without strong preference either way.,Grok
+Extraversion,3,Participates willingly in conversations yet does not always need to be the center of attention.,Grok
+Extraversion,3,Feels energized by some social events but tired after prolonged interaction.,Grok
+Extraversion,3,"They host balanced dinner parties, chat with coworkers at lunch, and alternate busy weekends with quiet nights in.",KimiK2
+Extraversion,3,"They enjoy both team sports and solitary reading, feel comfortable in meetings, and share jokes moderately.",KimiK2
+Extraversion,3,"They network when necessary, post life updates online, and feel energized or drained depending on the crowd vibe.",KimiK2
+Extraversion,3,"They greet neighbors warmly, volunteer for group tasks, and balance friend visits with personal downtime.",KimiK2
+Extraversion,3,"They speak confidently in class, attend concerts with friends, and choose either lively or calm environments freely.",KimiK2
+Extraversion,3,"Balances socializing with alone time, enjoying both in moderation.",LeChat
+Extraversion,3,Can be outgoing in familiar settings but also enjoys solitude.,LeChat
+Extraversion,3,Enjoys being around others but is not dependent on social stimulation.,LeChat
+Extraversion,3,Comfortable in both group and one-on-one interactions.,LeChat
+Extraversion,3,Adapts to social situations but does not always seek them out.,LeChat
+Extraversion,3,Is adaptable and can be outgoing or reserved depending on the situation.,MetaAI
+Extraversion,3,"Enjoys socializing, but also values alone time and can entertain themselves.",MetaAI
+Extraversion,3,"Can be the life of the party, but also happy to take a step back and let others shine.",MetaAI
+Extraversion,3,"Is comfortable in a variety of social situations, from large groups to one-on-one interactions.",MetaAI
+Extraversion,3,"Strikes a balance between socializing and alone time, feeling content with either.",MetaAI
+Extraversion,3,Comfortable in both social and quiet situations.,Perplexity
+Extraversion,3,Balances social engagement with independent time.,Perplexity
+Extraversion,3,Participates in conversation without seeking the spotlight.,Perplexity
+Extraversion,3,Shows moderate enthusiasm in social settings.,Perplexity
+Extraversion,3,Is friendly and approachable but not highly expressive.,Perplexity
+Extraversion,4,Enjoys frequent social interaction and draws energy from group activities.,ChatGPT
+Extraversion,4,Expresses enthusiasm and warmth in most social settings.,ChatGPT
+Extraversion,4,Readily engages in conversation and seeks out opportunities to connect with others.,ChatGPT
+Extraversion,4,Feels comfortable in lively environments and tends to be expressive.,ChatGPT
+Extraversion,4,Shows outgoing behavior and enjoys collaborative activities.,ChatGPT
+Extraversion,4,Actively seeks social interaction and feels energized by being around others in various settings.,Claude
+Extraversion,4,"Tends to be talkative and enthusiastic in groups, easily making conversation with new people.",Claude
+Extraversion,4,Thrives in stimulating environments and often takes on socially visible or leadership roles.,Claude
+Extraversion,4,"Feels most alive when surrounded by activity and people, finding solitude less appealing.",Claude
+Extraversion,4,Frequently initiates social plans and maintains a wide network of friends and acquaintances.,Claude
+Extraversion,4,Enjoys being around people and social events.,Copilot
+Extraversion,4,Shows strong enthusiasm and energy in groups.,Copilot
+Extraversion,4,Feels energized by social interaction.,Copilot
+Extraversion,4,Actively seeks opportunities for engagement.,Copilot
+Extraversion,4,Thrives in lively and dynamic environments.,Copilot
+Extraversion,4,"Gregarious and energised by social interaction, often seeking out the company of others.",Deepseek
+Extraversion,4,"Tends to be talkative, assertive, and comfortable being the focus of attention in groups.",Deepseek
+Extraversion,4,Has a wide social network and prefers to share thoughts and activities with people rather than alone.,Deepseek
+Extraversion,4,Finds solitude less stimulating and may get restless without regular social engagement.,Deepseek
+Extraversion,4,Approaches the world with enthusiasm and is often seen as outgoing and people-oriented.,Deepseek
+Extraversion,4,"Very outgoing, energized by social settings, and enjoys communicating with others.",Gemini
+Extraversion,4,Has a wide circle of friends and actively seeks out exciting activities and company.,Gemini
+Extraversion,4,"Is notably talkative and enthusiastic, often taking charge or leading groups.",Gemini
+Extraversion,4,Expresses positive emotions freely and is generally warm and engaging toward others.,Gemini
+Extraversion,4,Finds it easy to start conversations and readily asserts opinions in group settings.,Gemini
+Extraversion,4,"Thrives in social settings and actively seeks out parties, events, and group activities.",Grok
+Extraversion,4,"Talks enthusiastically, enjoys meeting new people, and feels energized by crowds.",Grok
+Extraversion,4,Naturally takes the lead in conversations and loves being the center of attention.,Grok
+Extraversion,4,Feels bored or restless when alone for too long and prefers constant company.,Grok
+Extraversion,4,Displays high energy and expressiveness that draws others in effortlessly.,Grok
+Extraversion,4,"They strike up conversations in queues, organize weekend trips, and feel restless when alone for too long.",KimiK2
+Extraversion,4,"They thrive at crowded conferences, post daily stories, and quickly befriend coworkers and neighbors.",KimiK2
+Extraversion,4,"They volunteer to emcee events, dominate brainstorming sessions, and recharge best through lively social activities.",KimiK2
+Extraversion,4,"They plan back-to-back gatherings, speak loudly and gesturally, and crave being where the action is.",KimiK2
+Extraversion,4,"They choose sales or entertainment roles, enjoy group travel, and feel bored during quiet, solitary evenings.",KimiK2
+Extraversion,4,"Energized by social interaction, often seeking out group activities.",LeChat
+Extraversion,4,Enjoys being the center of attention and meeting new people.,LeChat
+Extraversion,4,"Outgoing, talkative, and enthusiastic in social settings.",LeChat
+Extraversion,4,Thrives in lively environments and enjoys being around others.,LeChat
+Extraversion,4,Finds energy in social situations and is often the initiator of plans.,LeChat
+Extraversion,4,"Is outgoing and sociable, often taking the lead in group conversations.",MetaAI
+Extraversion,4,Thrives in social situations and tends to seek out opportunities to interact with others.,MetaAI
+Extraversion,4,Enjoys being around people and can become energized by social interactions.,MetaAI
+Extraversion,4,Is often described as charismatic and may have a large social circle.,MetaAI
+Extraversion,4,Tends to be assertive and confident in social situations.,MetaAI
+Extraversion,4,Enthusiastic and energized by social interactions.,Perplexity
+Extraversion,4,"Outgoing and communicative, enjoying team activities.",Perplexity
+Extraversion,4,Talkative and confident in social situations.,Perplexity
+Extraversion,4,Actively seeks connection and shared experiences.,Perplexity
+Extraversion,4,Expresses warmth and optimism in group settings.,Perplexity
+Extraversion,5,Actively seeks stimulation and thrives on constant social engagement.,ChatGPT
+Extraversion,5,"Displays high enthusiasm, expressiveness, and a strong need for interaction.",ChatGPT
+Extraversion,5,Feels energized by being around others and frequently initiates social activity.,ChatGPT
+Extraversion,5,"Shows bold, outgoing behavior and prefers highly stimulating environments.",ChatGPT
+Extraversion,5,Naturally gravitates toward leadership and group involvement.,ChatGPT
+Extraversion,5,Constantly seeks social stimulation and feels most fulfilled when surrounded by people and activity.,Claude
+Extraversion,5,"Demonstrates exceptional sociability and charisma, naturally drawing others in and dominating conversations.",Claude
+Extraversion,5,"Thrives on being the center of attention and actively pursues high-energy, socially vibrant experiences.",Claude
+Extraversion,5,Finds extended periods of solitude uncomfortable and seeks almost continuous social engagement.,Claude
+Extraversion,5,Displays boundless enthusiasm in social settings and effortlessly connects with people across diverse contexts.,Claude
+Extraversion,5,Dominates social settings with constant energy and enthusiasm.,Copilot
+Extraversion,5,Thrives on being the center of attention.,Copilot
+Extraversion,5,Seeks nonstop interaction and stimulation.,Copilot
+Extraversion,5,Exudes charisma and liveliness in every situation.,Copilot
+Extraversion,5,Feels most fulfilled in highly social environments.,Copilot
+Extraversion,5,Thrives on constant social stimulation and derives energy from being around people almost continuously.,Deepseek
+Extraversion,5,"Exceptionally assertive, talkative, and drawn to high-energy, group-oriented environments.",Deepseek
+Extraversion,5,"Feels constrained and under-stimulated when alone for extended periods, craving interaction.",Deepseek
+Extraversion,5,"Naturally takes center stage, enjoys meeting new people, and has a very extensive social network.",Deepseek
+Extraversion,5,"Life is experienced largely through external engagement, action, and vibrant social exchange.",Deepseek
+Extraversion,5,"Is the ultimate social butterfly, intensely excitable, and constantly seeking group interaction.",Gemini
+Extraversion,5,Demands to be the center of attention and can be overly dominating in social interactions.,Gemini
+Extraversion,5,"Extremely assertive and energetic, thriving on noise, crowds, and high-stimulation environments.",Gemini
+Extraversion,5,May speak before thinking and is characterized by a relentlessly optimistic and cheerful demeanor.,Gemini
+Extraversion,5,Has an almost insatiable need for the company of others and quickly grows bored when alone.,Gemini
+Extraversion,5,"Constantly seeks stimulation from others and feels most alive in large, energetic crowds.",Grok
+Extraversion,5,"Talks almost nonstop, dominates conversations, and exudes boundless enthusiasm.",Grok
+Extraversion,5,Becomes visibly restless or depressed without frequent social interaction and attention.,Grok
+Extraversion,5,"Appears extremely outgoing, assertive, and charismatic in virtually every situation.",Grok
+Extraversion,5,Feeds off the energy of others and rarely enjoys or seeks solitary activities.,Grok
+Extraversion,5,"They chat nonstop with strangers, throw massive themed parties, and feel anxious when solitude lasts mere hours.",KimiK2
+Extraversion,5,"They broadcast every activity live, crave constant applause, and dominate every room they enter.",KimiK2
+Extraversion,5,"They juggle multiple friend groups, speak over others, and schedule social events from dawn to midnight daily.",KimiK2
+Extraversion,5,"They pursue public-facing careers, thrive on adrenaline of crowds, and interpret silence as something going wrong.",KimiK2
+Extraversion,5,"They initiate conversations across languages, feed off festival energy, and feel most alive when center stage.",KimiK2
+Extraversion,5,"Highly sociable, energetic, and eager to engage with large groups.",LeChat
+Extraversion,5,Loves being the center of attention and is rarely alone by choice.,LeChat
+Extraversion,5,Thrives on social stimulation and is often the life of the party.,LeChat
+Extraversion,5,Actively seeks out new social connections and enjoys being around people constantly.,LeChat
+Extraversion,5,"Feels most alive in bustling, interactive environments.",LeChat
+Extraversion,5,"Is extremely outgoing and sociable, often the center of attention.",MetaAI
+Extraversion,5,Thrives in high-energy environments and tends to seek out excitement and adventure.,MetaAI
+Extraversion,5,Has a strong desire to be around people and may feel restless when alone.,MetaAI
+Extraversion,5,Is often described as boisterous and may dominate conversations or gatherings.,MetaAI
+Extraversion,5,"Tends to be impulsive and spontaneous, often taking risks and seeking out new experiences.",MetaAI
+Extraversion,5,"Highly talkative, energetic, and thrives around others.",Perplexity
+Extraversion,5,Dominates social settings with charisma and enthusiasm.,Perplexity
+Extraversion,5,Constantly seeks stimulation and lively company.,Perplexity
+Extraversion,5,Radiates energy and enjoys leading group activities.,Perplexity
+Extraversion,5,"Feels most alive in social, fast-paced environments.",Perplexity
+Neuroticism,1,Remains calm and emotionally steady even in stressful situations.,ChatGPT
+Neuroticism,1,Shows little reactivity to challenges and recovers quickly from setbacks.,ChatGPT
+Neuroticism,1,Feels secure and maintains a consistently even mood.,ChatGPT
+Neuroticism,1,Experiences minimal worry or emotional turbulence.,ChatGPT
+Neuroticism,1,Handles uncertainty with confidence and composure.,ChatGPT
+Neuroticism,1,"Remains remarkably calm and composed even in stressful situations, rarely experiencing anxiety or worry.",Claude
+Neuroticism,1,"Shows exceptional emotional stability and resilience, bouncing back quickly from setbacks or disappointments.",Claude
+Neuroticism,1,Rarely feels overwhelmed by negative emotions and maintains an even temperament across various circumstances.,Claude
+Neuroticism,1,"Handles criticism and challenges with ease, showing little emotional reactivity to frustrations or pressures.",Claude
+Neuroticism,1,"Maintains consistent optimism and confidence, with minimal tendency toward self-doubt or emotional distress.",Claude
+Neuroticism,1,Remains calm and rarely feels anxious.,Copilot
+Neuroticism,1,Shows emotional stability in stressful situations.,Copilot
+Neuroticism,1,Rarely experiences mood swings or worry.,Copilot
+Neuroticism,1,Handles challenges with composure and resilience.,Copilot
+Neuroticism,1,Maintains a steady and relaxed outlook.,Copilot
+Neuroticism,1,"Exceptionally calm, emotionally stable, and resilient in the face of stress or adversity.",Deepseek
+Neuroticism,1,"Rarely experiences strong negative emotions like anxiety, sadness, or irritability.",Deepseek
+Neuroticism,1,"Feels secure and unflappable, with emotions that are steady and predictable even during challenges.",Deepseek
+Neuroticism,1,"Takes setbacks in stride, viewing them as temporary and manageable without significant distress.",Deepseek
+Neuroticism,1,Has a very high threshold for stress and is not prone to worry or self-doubt.,Deepseek
+Neuroticism,1,"Exceptionally calm, self-assured, and rarely experiences negative emotions like stress or worry.",Gemini
+Neuroticism,1,"Highly emotionally stable, maintaining composure even in the face of significant crisis.",Gemini
+Neuroticism,1,Exhibits robust emotional resilience and quickly returns to baseline after any stressor.,Gemini
+Neuroticism,1,"Free of anxiety and self-consciousness, approaching life with profound confidence.",Gemini
+Neuroticism,1,"Is reliably even-tempered, rarely irritable or prone to mood swings.",Gemini
+Neuroticism,1,Remains calm and emotionally stable even under intense pressure or adversity.,Grok
+Neuroticism,1,"Rarely feels anxious, sad, or angry and recovers quickly from setbacks.",Grok
+Neuroticism,1,"Appears extremely relaxed, confident, and unflappable in nearly all situations.",Grok
+Neuroticism,1,Experiences very little mood fluctuation and handles criticism or failure with ease.,Grok
+Neuroticism,1,"Maintains a steady, positive outlook regardless of external stressors.",Grok
+Neuroticism,1,"They stay calm during crises, shrug off criticism, and rarely worry about future uncertainties.",KimiK2
+Neuroticism,1,"They bounce back quickly from setbacks, sleep soundly, and maintain steady confidence under pressure.",KimiK2
+Neuroticism,1,"They overlook minor annoyances, feel optimistic most days, and seldom experience intense anger or sadness.",KimiK2
+Neuroticism,1,"They handle rejection gracefully, keep emotions even, and rarely complain about aches or stress.",KimiK2
+Neuroticism,1,"They laugh off mistakes, avoid rumination, and appear unflappable in emergencies or confrontations.",KimiK2
+Neuroticism,1,"Remains calm and composed, rarely experiencing emotional turmoil.",LeChat
+Neuroticism,1,Handles stress with ease and is not easily rattled.,LeChat
+Neuroticism,1,"Maintains a steady, positive outlook even in challenging situations.",LeChat
+Neuroticism,1,Rarely worries and is generally content with life.,LeChat
+Neuroticism,1,Emotionally resilient and slow to react to negative events.,LeChat
+Neuroticism,1,"Exceptionally calm and resilient, they weather life's storms with ease and composure.",MetaAI
+Neuroticism,1,"They tend to be secure and even-tempered, handling stress with a sense of control.",MetaAI
+Neuroticism,1,"Emotionally stable, they rarely get rattled or flaced by life's challenges.",MetaAI
+Neuroticism,1,"Their emotional landscape is generally serene, with few turbulent episodes.",MetaAI
+Neuroticism,1,"They exhibit a stable emotional baseline, unfazed by most stressors.",MetaAI
+Neuroticism,1,Calm and emotionally stable under pressure.,Perplexity
+Neuroticism,1,Rarely experiences anxiety or mood swings.,Perplexity
+Neuroticism,1,Even-tempered and resilient to stress.,Perplexity
+Neuroticism,1,Maintains composure in challenging circumstances.,Perplexity
+Neuroticism,1,Emotionally steady and seldom upset by adversity.,Perplexity
+Neuroticism,2,Experiences mild stress at times but generally manages emotions well.,ChatGPT
+Neuroticism,2,Shows occasional worry while maintaining overall stability.,ChatGPT
+Neuroticism,2,May feel tense in certain situations but typically regains calm quickly.,ChatGPT
+Neuroticism,2,Displays minor emotional fluctuations without long-lasting effects.,ChatGPT
+Neuroticism,2,Handles everyday concerns with reasonable resilience.,ChatGPT
+Neuroticism,2,Generally remains calm and stable with occasional moments of stress or worry in challenging situations.,Claude
+Neuroticism,2,"Manages emotions effectively most of the time, though may experience temporary anxiety during significant difficulties.",Claude
+Neuroticism,2,Shows good emotional resilience while being realistically affected by major setbacks or disappointments.,Claude
+Neuroticism,2,Maintains composure in most circumstances but may need time to process particularly stressful events.,Claude
+Neuroticism,2,Experiences moderate emotional reactions that are proportionate to situations without becoming overwhelming.,Claude
+Neuroticism,2,Occasionally feels stress but recovers quickly.,Copilot
+Neuroticism,2,Shows mild sensitivity to negative emotions.,Copilot
+Neuroticism,2,Can worry at times but remains mostly stable.,Copilot
+Neuroticism,2,Handles setbacks with moderate resilience.,Copilot
+Neuroticism,2,Displays limited emotional volatility.,Copilot
+Neuroticism,2,"Generally even-tempered, with only occasional and mild experiences of worry or sadness.",Deepseek
+Neuroticism,2,Manages stress well and negative emotions are typically short-lived and situation-specific.,Deepseek
+Neuroticism,2,"Feels mostly secure, though can be rattled by unexpected major threats or losses.",Deepseek
+Neuroticism,2,"Has a optimistic and relaxed outlook, with a low tendency to dwell on problems or perceived slights.",Deepseek
+Neuroticism,2,"Emotional reactions are moderate and controlled, rarely interfering with daily functioning.",Deepseek
+Neuroticism,2,Generally secure and relaxed but can feel mild stress in highly demanding situations.,Gemini
+Neuroticism,2,Manages day-to-day pressure effectively and experiences few disruptive mood fluctuations.,Gemini
+Neuroticism,2,Rarely dwells on past mistakes or worries excessively about the future.,Gemini
+Neuroticism,2,Exhibits good coping mechanisms and recovers quickly from setbacks or disappointment.,Gemini
+Neuroticism,2,Tends to be confident and reasonably satisfied with their life and circumstances.,Gemini
+Neuroticism,2,Generally stays calm but can feel occasional mild worry or irritation.,Grok
+Neuroticism,2,Experiences lower-than-average emotional ups and downs and recovers fairly quickly.,Grok
+Neuroticism,2,Handles most stress well yet may feel slightly uneasy in highly uncertain situations.,Grok
+Neuroticism,2,Rarely dwells on negative emotions and maintains good overall emotional stability.,Grok
+Neuroticism,2,Shows only minor mood swings and feels secure in most areas of life.,Grok
+Neuroticism,2,They occasionally fret before big presentations yet regroup quickly after a short walk or pep talk.,KimiK2
+Neuroticism,2,"They feel mild frustration in traffic, sleep fine most nights, and move on from minor criticism within hours.",KimiK2
+Neuroticism,2,"They worry briefly about deadlines, vent to a friend, then refocus energy on practical solutions.",KimiK2
+Neuroticism,2,They show slight embarrassment when stumbling publicly yet laugh along once the moment passes.,KimiK2
+Neuroticism,2,"They experience normal exam nerves, cope with breathing exercises, and seldom dwell on hypothetical problems.",KimiK2
+Neuroticism,2,Occasionally feels anxious or upset but recovers quickly.,LeChat
+Neuroticism,2,Generally stable but may experience mild stress in difficult situations.,LeChat
+Neuroticism,2,Can be bothered by problems but does not dwell on them.,LeChat
+Neuroticism,2,"Mostly even-tempered, with occasional moments of emotional sensitivity.",LeChat
+Neuroticism,2,Handles most challenges with composure but may feel overwhelmed at times.,LeChat
+Neuroticism,2,"Generally calm, they occasionally experience mild anxiety or worry, but it doesn't dominate their life.",MetaAI
+Neuroticism,2,"Mostly even-keeled, they have occasional moments of emotional vulnerability.",MetaAI
+Neuroticism,2,"They tend to be fairly relaxed, with stress affecting them only occasionally.",MetaAI
+Neuroticism,2,"Their emotions are relatively stable, with occasional dips into self-doubt or worry.",MetaAI
+Neuroticism,2,"They handle most challenges with ease, but may occasionally feel a bit overwhelmed.",MetaAI
+Neuroticism,2,Generally calm with occasional emotional reactions.,Perplexity
+Neuroticism,2,Handles most stress well but can get uneasy at times.,Perplexity
+Neuroticism,2,Usually relaxed though mildly affected by tension.,Perplexity
+Neuroticism,2,"Stable overall, with brief periods of worry or frustration.",Perplexity
+Neuroticism,2,Shows mild sensitivity to pressure but recovers quickly.,Perplexity
+Neuroticism,3,Experiences average emotional ups and downs typical of daily life.,ChatGPT
+Neuroticism,3,Feels stress in challenging situations but manages it with effort.,ChatGPT
+Neuroticism,3,Shows moderate worry or tension without becoming overwhelmed.,ChatGPT
+Neuroticism,3,Balances emotional sensitivity with reasonable coping skills.,ChatGPT
+Neuroticism,3,Demonstrates a typical range of emotional reactivity.,ChatGPT
+Neuroticism,3,"Experiences a typical range of emotions, handling stress reasonably well while acknowledging when feeling overwhelmed.",Claude
+Neuroticism,3,Shows balanced emotional responses with both stability and appropriate sensitivity to life circumstances.,Claude
+Neuroticism,3,Manages everyday stressors adequately while occasionally struggling with more intense or prolonged challenges.,Claude
+Neuroticism,3,Demonstrates moderate worry and self-doubt at times without these feelings dominating overall functioning.,Claude
+Neuroticism,3,"Recovers from setbacks at a reasonable pace, neither bouncing back immediately nor dwelling excessively.",Claude
+Neuroticism,3,Balances calmness with occasional worry.,Copilot
+Neuroticism,3,Shows moderate emotional sensitivity.,Copilot
+Neuroticism,3,Can feel stress but manages it reasonably well.,Copilot
+Neuroticism,3,Experiences ups and downs without extremes.,Copilot
+Neuroticism,3,Maintains average emotional stability.,Copilot
+Neuroticism,3,"Experiences a typical range of ups and downs, with manageable levels of stress and worry.",Deepseek
+Neuroticism,3,Has moments of anxiety or irritability but generally regains emotional equilibrium without too much trouble.,Deepseek
+Neuroticism,3,"Can feel nervous before important events or sad after disappointments, but these feelings are proportional.",Deepseek
+Neuroticism,3,"Emotional sensitivity is average, reacting to clear stressors but not to minor, everyday frustrations.",Deepseek
+Neuroticism,3,"Possesses a reasonable degree of self-confidence and resilience, though not unshakable.",Deepseek
+Neuroticism,3,"Experiences an average level of stress and worry, similar to the general population.",Gemini
+Neuroticism,3,Experiences mood swings occasionally but is mostly stable and capable of emotional regulation.,Gemini
+Neuroticism,3,"Can become anxious or irritable under pressure, but these feelings are temporary.",Gemini
+Neuroticism,3,Has moderate vulnerability to stress and uses standard coping strategies to manage it.,Gemini
+Neuroticism,3,Is neither overly self-conscious nor completely invulnerable to criticism.,Gemini
+Neuroticism,3,"Experiences a typical range of emotions, including moderate stress, sadness, or anger at times.",Grok
+Neuroticism,3,Feels occasional anxiety or low mood but generally manages emotions effectively.,Grok
+Neuroticism,3,Reacts to setbacks with average intensity and recovers within a reasonable time.,Grok
+Neuroticism,3,Shows normal sensitivity to criticism and everyday pressures without extremes.,Grok
+Neuroticism,3,Maintains decent emotional balance yet can feel worried or blue under significant stress.,Grok
+Neuroticism,3,"They stress over monthly bills, check locks twice, yet manage daily tasks with moderate effort.",KimiK2
+Neuroticism,3,"They replay awkward conversations sometimes, feel butterflies before social events, then enjoy themselves.",KimiK2
+Neuroticism,3,"They complain about workload spikes, sleep restlessly during crises, but maintain overall functionality.",KimiK2
+Neuroticism,3,"They take criticism personally, seek reassurance, yet bounce back after a day or two of self-care.",KimiK2
+Neuroticism,3,"They worry about family health, prepare contingency plans, and balance anxiety with productive routines.",KimiK2
+Neuroticism,3,Experiences normal levels of stress and emotional fluctuation.,LeChat
+Neuroticism,3,Can be emotionally reactive but generally manages feelings well.,LeChat
+Neuroticism,3,Balances resilience with occasional vulnerability to stress.,LeChat
+Neuroticism,3,Feels emotions deeply but is able to cope effectively.,LeChat
+Neuroticism,3,Adapts to change but may experience temporary setbacks.,LeChat
+Neuroticism,3,"They experience a typical range of emotions, with stress and anxiety arising periodically.",MetaAI
+Neuroticism,3,"Their emotional state is somewhat variable, with ups and downs that are manageable.",MetaAI
+Neuroticism,3,"Moderately resilient, they cope with stress, but it can take a toll.",MetaAI
+Neuroticism,3,"They may struggle with self-doubt or worry, but are generally able to manage these feelings.",MetaAI
+Neuroticism,3,"Their emotions ebb and flow, with some days more challenging than others.",MetaAI
+Neuroticism,3,Experiences normal ups and downs without lasting distress.,Perplexity
+Neuroticism,3,Manages emotions fairly well but sometimes worries.,Perplexity
+Neuroticism,3,Responds emotionally to stress yet remains balanced.,Perplexity
+Neuroticism,3,Feels tension occasionally but not excessively.,Perplexity
+Neuroticism,3,Displays typical emotional reactivity without major instability.,Perplexity
+Neuroticism,4,Experiences frequent worry or stress and may feel easily unsettled.,ChatGPT
+Neuroticism,4,Shows heightened emotional sensitivity and reacts strongly to challenges.,ChatGPT
+Neuroticism,4,Feels anxious or self-doubting in demanding situations.,ChatGPT
+Neuroticism,4,Struggles at times to maintain emotional balance.,ChatGPT
+Neuroticism,4,May dwell on negative thoughts or perceived threats.,ChatGPT
+Neuroticism,4,"Frequently experiences anxiety, worry, or stress across various situations, even minor ones.",Claude
+Neuroticism,4,"Tends to be emotionally reactive and sensitive, with feelings being easily hurt or upset.",Claude
+Neuroticism,4,"Often dwells on problems or potential negative outcomes, finding it difficult to let go of concerns.",Claude
+Neuroticism,4,Experiences mood fluctuations regularly and may struggle with self-doubt or insecurity.,Claude
+Neuroticism,4,Takes longer to recover from setbacks and may feel overwhelmed by stressors that others handle easily.,Claude
+Neuroticism,4,Frequently experiences worry and stress.,Copilot
+Neuroticism,4,Shows strong sensitivity to negative emotions.,Copilot
+Neuroticism,4,Struggles with emotional stability under pressure.,Copilot
+Neuroticism,4,Often feels anxious or insecure.,Copilot
+Neuroticism,4,Has difficulty recovering from setbacks.,Copilot
+Neuroticism,4,"Often feels tense, worried, or emotionally reactive, experiencing negative emotions intensely.",Deepseek
+Neuroticism,4,Tends to interpret ordinary situations as threatening and minor frustrations as overwhelming.,Deepseek
+Neuroticism,4,"Frequent mood swings and a predisposition toward anxiety, sadness, or irritability.",Deepseek
+Neuroticism,4,"Struggles to bounce back from setbacks, often dwelling on problems and perceived failures.",Deepseek
+Neuroticism,4,"Self-confidence is fragile, and stress can significantly impact their emotional state and decisions.",Deepseek
+Neuroticism,4,"Prone to high levels of anxiety, worrying frequently about numerous aspects of life.",Gemini
+Neuroticism,4,"Experiences dramatic and intense mood swings, often feeling irritable and sad.",Gemini
+Neuroticism,4,Highly sensitive to stress and has difficulty recovering emotionally from minor setbacks.,Gemini
+Neuroticism,4,"Is often self-conscious, feels vulnerable, and struggles with persistent feelings of insecurity.",Gemini
+Neuroticism,4,Reacts with notable hostility or frustration when faced with obstacles or criticism.,Gemini
+Neuroticism,4,"Frequently feels anxious, tense, or moody even when situations are relatively calm.",Grok
+Neuroticism,4,Tends to worry excessively about potential problems and struggles to relax.,Grok
+Neuroticism,4,"Experiences strong emotional reactions to criticism, failure, or uncertainty.",Grok
+Neuroticism,4,"Often feels insecure, irritable, or overwhelmed by daily stressors.",Grok
+Neuroticism,4,Has noticeable mood swings and takes longer than average to recover from upsets.,Grok
+Neuroticism,4,"They lose sleep over small mistakes, catastrophize email tone, and often feel on edge without clear cause.",KimiK2
+Neuroticism,4,"They call doctors frequently, interpret neutral faces as angry, and struggle to stop rumination loops.",KimiK2
+Neuroticism,4,"They cancel plans due to nervous fatigue, second-guess every decision, and seek constant validation online.",KimiK2
+Neuroticism,4,"They experience sudden heart-racing episodes, fear worst-case scenarios, and overprepare for unlikely risks.",KimiK2
+Neuroticism,4,"They cry easily over minor spats, feel overwhelmed by multitasking, and keep worry journals nightly.",KimiK2
+Neuroticism,4,"Frequently experiences worry, anxiety, or mood swings.",LeChat
+Neuroticism,4,"Struggles with emotional stability, especially under pressure.",LeChat
+Neuroticism,4,Easily upset by minor setbacks and may overreact to stress.,LeChat
+Neuroticism,4,Tends to focus on negative outcomes and anticipates problems.,LeChat
+Neuroticism,4,Feels emotions intensely and may have difficulty calming down.,LeChat
+Neuroticism,4,"They often experience intense emotional distress, struggling with anxiety or insecurity.",MetaAI
+Neuroticism,4,"Frequently feeling stressed or overwhelmed, they may find it hard to cope.",MetaAI
+Neuroticism,4,"Their emotional state is often volatile, with mood swings and worry common.",MetaAI
+Neuroticism,4,"They tend to be highly sensitive to stress, reacting strongly to setbacks.",MetaAI
+Neuroticism,4,"Anxiety and self-doubt are frequent companions, making life more challenging.",MetaAI
+Neuroticism,4,Often experiences worry and emotional tension.,Perplexity
+Neuroticism,4,Sensitive to criticism and stress in daily life.,Perplexity
+Neuroticism,4,Frequently feels anxious or self-conscious.,Perplexity
+Neuroticism,4,Prone to negative emotions that can affect confidence.,Perplexity
+Neuroticism,4,Regularly struggles with frustration and emotional strain.,Perplexity
+Neuroticism,5,Experiences intense emotional reactions and frequent feelings of stress or worry.,ChatGPT
+Neuroticism,5,Struggles with persistent anxiety and heightened sensitivity to stressors.,ChatGPT
+Neuroticism,5,Often feels overwhelmed by challenges and vulnerable to mood changes.,ChatGPT
+Neuroticism,5,May interpret situations pessimistically and react strongly to uncertainty.,ChatGPT
+Neuroticism,5,Experiences ongoing emotional turbulence and difficulty calming down after stress.,ChatGPT
+Neuroticism,5,"Experiences intense and frequent negative emotions including anxiety, sadness, and irritability across most situations.",Claude
+Neuroticism,5,"Shows high emotional vulnerability and reactivity, with minor stressors often triggering significant distress.",Claude
+Neuroticism,5,Constantly worries about potential problems and struggles to feel calm or secure even in stable circumstances.,Claude
+Neuroticism,5,"Demonstrates persistent self-doubt and pessimism, finding it extremely difficult to bounce back from difficulties.",Claude
+Neuroticism,5,"Feels overwhelmed by emotions frequently, with stress and negative feelings significantly impacting daily life.",Claude
+Neuroticism,5,Highly prone to anxiety and emotional distress.,Copilot
+Neuroticism,5,Experiences intense mood swings and worry.,Copilot
+Neuroticism,5,Struggles greatly with stress and insecurity.,Copilot
+Neuroticism,5,Feels overwhelmed by negative emotions.,Copilot
+Neuroticism,5,Shows extreme emotional instability in daily life.,Copilot
+Neuroticism,5,"Experiences intense, chronic negative emotions like anxiety, despair, and anger that feel uncontrollable.",Deepseek
+Neuroticism,5,"Extremely vulnerable to stress, often perceiving the world as dangerous and overwhelming.",Deepseek
+Neuroticism,5,"Emotional reactions are severe and disproportionate, with great difficulty regaining calm.",Deepseek
+Neuroticism,5,"Prone to deep self-doubt, catastrophic thinking, and feeling easily hurt or rejected.",Deepseek
+Neuroticism,5,"Daily functioning can be impaired by persistent worry, mood instability, and emotional sensitivity.",Deepseek
+Neuroticism,5,"Suffers from chronic, intense anxiety, often feeling fearful and distressed in daily life.",Gemini
+Neuroticism,5,"Experiences frequent, severe mood dysregulation and is overwhelmed by minor stressors.",Gemini
+Neuroticism,5,"Highly emotionally reactive and vulnerable, struggling immensely to cope with adversity.",Gemini
+Neuroticism,5,"Is pathologically self-conscious, leading to significant social inhibition and low self-worth.",Gemini
+Neuroticism,5,"The slightest change can trigger intense anger, sadness, or a total sense of vulnerability.",Gemini
+Neuroticism,5,"Almost constantly feels intense anxiety, sadness, anger, or emotional turmoil.",Grok
+Neuroticism,5,"Reacts to even minor stressors with overwhelming worry, panic, or despair.",Grok
+Neuroticism,5,Experiences extreme mood swings and finds it nearly impossible to feel calm or secure.,Grok
+Neuroticism,5,"Feels chronically tense, vulnerable, and on the verge of emotional collapse.",Grok
+Neuroticism,5,"Carries persistent feelings of guilt, shame, or dread that dominate daily life.",Grok
+Neuroticism,5,"They panic over harmless noises, imagine catastrophic illnesses, and feel unable to control relentless dread.",KimiK2
+Neuroticism,5,"They stay awake for days fearing job loss, interpret every cough as fatal, and spiral into despair rapidly.",KimiK2
+Neuroticism,5,"They avoid leaving home, burst into tears unpredictably, and experience intense physical symptoms of anxiety.",KimiK2
+Neuroticism,5,"They require constant reassurance, feel persecuted by minor feedback, and oscillate between rage and hopelessness.",KimiK2
+Neuroticism,5,"They catastrophize global events personally, struggle with basic tasks, and feel emotions with overwhelming intensity.",KimiK2
+Neuroticism,5,"Highly sensitive to stress, often feeling overwhelmed or anxious.",LeChat
+Neuroticism,5,Experiences frequent mood swings and struggles with emotional regulation.,LeChat
+Neuroticism,5,Prone to negative thinking and may catastrophize situations.,LeChat
+Neuroticism,5,Finds it difficult to cope with change or uncertainty.,LeChat
+Neuroticism,5,Easily upset and may feel emotionally exhausted by daily challenges.,LeChat
+Neuroticism,5,"Constantly on edge, they struggle to manage overwhelming anxiety and emotional turmoil.",MetaAI
+Neuroticism,5,"Their emotional landscape is intensely turbulent, with frequent crises and distress.",MetaAI
+Neuroticism,5,"Overwhelmed by stress and anxiety, they often feel like they're barely coping.",MetaAI
+Neuroticism,5,"Intense emotional pain is a frequent experience, making daily life a challenge.",MetaAI
+Neuroticism,5,They are highly prone to extreme mood swings and emotional reactivity.,MetaAI
+Neuroticism,5,Very sensitive to stress and easily overwhelmed by emotion.,Perplexity
+Neuroticism,5,Tends to experience frequent anxiety and mood changes.,Perplexity
+Neuroticism,5,Highly reactive to perceived threats or criticism.,Perplexity
+Neuroticism,5,"Often feels insecure, fearful, or emotionally unsettled.",Perplexity
+Neuroticism,5,Experiences strong emotional highs and lows with intensity.,Perplexity
+Openness,1,Shows little interest in new ideas or experiences and prefers familiar routines.,ChatGPT
+Openness,1,Rarely seeks out novelty and tends to remain within well-known boundaries.,ChatGPT
+Openness,1,"Approaches change cautiously and favors traditional, predictable approaches.",ChatGPT
+Openness,1,Prefers concrete information over abstract thinking or imaginative exploration.,ChatGPT
+Openness,1,Demonstrates limited curiosity about new concepts or creative pursuits.,ChatGPT
+Openness,1,"Prefers familiar routines and traditional approaches, showing little interest in abstract ideas or new experiences.",Claude
+Openness,1,Values practicality over imagination and tends to stick with conventional methods and perspectives.,Claude
+Openness,1,Finds comfort in the familiar and shows minimal curiosity about unconventional ideas or artistic pursuits.,Claude
+Openness,1,Focuses on concrete facts rather than theoretical concepts and prefers established ways of doing things.,Claude
+Openness,1,"Shows little enthusiasm for exploring new cultures, ideas, or creative activities beyond their usual sphere.",Claude
+Openness,1,Prefers routine and avoids new experiences.,Copilot
+Openness,1,Shows little interest in abstract ideas or creativity.,Copilot
+Openness,1,Sticks to familiar traditions and established methods.,Copilot
+Openness,1,Rarely seeks out cultural or artistic activities.,Copilot
+Openness,1,Finds change unsettling and resists novelty.,Copilot
+Openness,1,Prefers familiar routines and concrete facts over new ideas or abstract concepts.,Deepseek
+Openness,1,"Feels most comfortable with traditional, straightforward approaches and practical matters.",Deepseek
+Openness,1,Tends to view artistic or philosophical pursuits as unnecessary or confusing.,Deepseek
+Openness,1,Shows little interest in exploring unconventional viewpoints or imaginative scenarios.,Deepseek
+Openness,1,"Values stability and common sense, often avoiding speculative or theoretical discussions.",Deepseek
+Openness,1,"Prefers familiar routines and traditional ways of doing things, showing little curiosity.",Gemini
+Openness,1,Rarely seeks out new experiences or entertains abstract or complex ideas.,Gemini
+Openness,1,"Tends to be very practical, conventional, and resistant to change.",Gemini
+Openness,1,Has a narrow range of interests and is uncomfortable with ambiguity.,Gemini
+Openness,1,Focuses on the concrete and avoids artistic or imaginative pursuits.,Gemini
+Openness,1,Strongly prefers familiar routines and traditional ideas while avoiding anything abstract or unconventional.,Grok
+Openness,1,"Shows little curiosity about new ideas and feels most comfortable with practical, well-known activities.",Grok
+Openness,1,"Tends to reject imagination and artistic interests in favor of concrete, down-to-earth thinking.",Grok
+Openness,1,"Dislikes change, new foods, or unusual perspectives and sticks firmly to what is already known.",Grok
+Openness,1,Has a very conventional mindset and rarely feels drawn to creative or intellectual exploration.,Grok
+Openness,1,They stick to familiar routines and rarely feel curious about abstract ideas or artistic experiences.,KimiK2
+Openness,1,They prefer concrete facts over imagination and usually avoid creative or unconventional activities.,KimiK2
+Openness,1,"They find new concepts uncomfortable and tend to dismiss art, philosophy, or global issues as unimportant.",KimiK2
+Openness,1,"They choose practical hobbies and feel skeptical of change, innovation, or experimental approaches.",KimiK2
+Openness,1,They enjoy predictable pastimes and rarely question traditional values or different cultural viewpoints.,KimiK2
+Openness,1,"Prefers routine and familiarity, often resistant to new ideas or changes in environment.",LeChat
+Openness,1,"Tends to avoid creative or abstract activities, favoring practical and traditional approaches.",LeChat
+Openness,1,"Displays little interest in art, imagination, or unconventional experiences.",LeChat
+Openness,1,"Feels uncomfortable with ambiguity and prefers clear, straightforward tasks.",LeChat
+Openness,1,"Rarely seeks out new experiences, sticking to what is known and predictable.",LeChat
+Openness,1,"Prefers routine and familiarity, with a strong appreciation for tradition and established ways of doing things.",MetaAI
+Openness,1,"Tends to be practical and straightforward, focusing on concrete realities rather than abstract possibilities.",MetaAI
+Openness,1,"Values simplicity and clarity, often preferring straightforward solutions over complex or innovative approaches.",MetaAI
+Openness,1,"Generally avoids ambiguity and uncertainty, seeking out structure and clear guidelines.",MetaAI
+Openness,1,"Comfortable with established norms and practices, often preferring to fit in rather than stand out.",MetaAI
+Openness,1,Shows little interest in new experiences or abstract ideas.,Perplexity
+Openness,1,Prefers routine and familiar activities over imaginative pursuits.,Perplexity
+Openness,1,Tends to be traditional and avoids unconventional thinking.,Perplexity
+Openness,1,"Has limited curiosity about art, culture, or novel topics.",Perplexity
+Openness,1,Sticks to established ways and seldom experiments with new ideas.,Perplexity
+Openness,2,Shows some hesitation toward new experiences but can adapt when needed.,ChatGPT
+Openness,2,Engages in new ideas occasionally but usually defaults to what is familiar.,ChatGPT
+Openness,2,"Prefers practical, routine solutions while leaving some room for novelty.",ChatGPT
+Openness,2,Exhibits mild curiosity but rarely pursues it deeply.,ChatGPT
+Openness,2,Accepts change gradually and often with reservations.,ChatGPT
+Openness,2,Generally prefers the familiar but occasionally explores new ideas when they seem practical or relevant.,Claude
+Openness,2,Tends toward conventional thinking while maintaining some receptiveness to new perspectives if presented clearly.,Claude
+Openness,2,Values stability and routine but can appreciate occasional variety in controlled or comfortable settings.,Claude
+Openness,2,"Shows selective interest in new experiences, particularly those that align with existing interests or values.",Claude
+Openness,2,Appreciates straightforward approaches while being willing to consider alternative methods when necessary.,Claude
+Openness,2,Occasionally tries new things but prefers the familiar.,Copilot
+Openness,2,Shows limited curiosity about abstract or imaginative topics.,Copilot
+Openness,2,Enjoys practical activities over creative pursuits.,Copilot
+Openness,2,May explore new ideas but quickly returns to routine.,Copilot
+Openness,2,Has some tolerance for change but prefers stability.,Copilot
+Openness,2,"Generally pragmatic, with occasional interest in a specific creative or intellectual area.",Deepseek
+Openness,2,Prefers the known but can adapt to moderate change when it's clearly beneficial.,Deepseek
+Openness,2,Appreciates some forms of art or novelty but doesn't actively seek them out regularly.,Deepseek
+Openness,2,Has a few preferred interests and is content to stick with them rather than explore widely.,Deepseek
+Openness,2,Sees value in both tradition and innovation but leans toward the tried and true.,Deepseek
+Openness,2,Generally prefers established methods but is sometimes willing to consider new ideas.,Gemini
+Openness,2,Finds most comfort in routine but occasionally engages in novel activities.,Gemini
+Openness,2,"Shows a moderate appreciation for art or philosophy, without deep engagement.",Gemini
+Openness,2,"Is mostly pragmatic, favoring the familiar over the exciting and unknown.",Gemini
+Openness,2,May be skeptical of the unconventional but not entirely closed-minded.,Gemini
+Openness,2,Generally prefers the tried-and-true over experimenting with new ideas or experiences.,Grok
+Openness,2,"Enjoys some variety but feels uneasy with highly abstract art, philosophy, or drastic changes.",Grok
+Openness,2,Shows moderate curiosity yet quickly returns to familiar habits and realistic thinking.,Grok
+Openness,2,"Rarely seeks out novel experiences and leans toward conventional tastes in music, food, and culture.",Grok
+Openness,2,Appreciates straightforward ideas and finds overly imaginative or unconventional people puzzling.,Grok
+Openness,2,They occasionally read or travel but usually stay within well-known interests and comfort zones.,KimiK2
+Openness,2,"They show mild curiosity about new ideas yet hesitate to explore unfamiliar music, food, or art.",KimiK2
+Openness,2,They tolerate some change at work but prefer clear instructions and proven methods over brainstorming.,KimiK2
+Openness,2,They enjoy occasional documentaries or museums yet choose mainstream entertainment most of the time.,KimiK2
+Openness,2,"They can discuss abstract topics when prompted but quickly shift back to everyday, practical matters.",KimiK2
+Openness,2,Occasionally tries new things but generally prefers the familiar and established.,LeChat
+Openness,2,Shows limited curiosity about abstract concepts or artistic expressions.,LeChat
+Openness,2,Enjoys some variety but is cautious about stepping too far outside their comfort zone.,LeChat
+Openness,2,May appreciate some forms of creativity but does not actively pursue them.,LeChat
+Openness,2,Prefers practical solutions over theoretical or imaginative ones.,LeChat
+Openness,2,"Tends to be down-to-earth and pragmatic, with a focus on practical solutions rather than novel ideas.",MetaAI
+Openness,2,Prefers familiar experiences and may be cautious when faced with unfamiliar or unconventional approaches.,MetaAI
+Openness,2,Values tradition and may be skeptical of new or untested ideas.,MetaAI
+Openness,2,"Generally prefers to stick with what they know and understand, rather than exploring new possibilities.",MetaAI
+Openness,2,"May be seen as practical and reliable, with a focus on getting things done rather than exploring abstract concepts.",MetaAI
+Openness,2,Shows some curiosity but usually relies on familiar ways of doing things.,Perplexity
+Openness,2,Occasionally explores new interests but prefers predictability.,Perplexity
+Openness,2,"Displays cautious creativity, leaning toward practicality.",Perplexity
+Openness,2,Enjoys some variety but feels most comfortable with the known.,Perplexity
+Openness,2,Is mildly imaginative yet values routine and structure.,Perplexity
+Openness,3,Balances comfort with routine and interest in new ideas.,ChatGPT
+Openness,3,Shows moderate curiosity and explores new experiences when they seem worthwhile.,ChatGPT
+Openness,3,Combines practical thinking with occasional creativity or imagination.,ChatGPT
+Openness,3,Is open to both familiar and novel approaches depending on the situation.,ChatGPT
+Openness,3,Demonstrates a flexible but not strongly adventurous mindset.,ChatGPT
+Openness,3,Balances appreciation for both traditional approaches and novel ideas depending on the situation.,Claude
+Openness,3,Shows moderate curiosity about new experiences while maintaining comfort with familiar routines.,Claude
+Openness,3,"Engages with abstract concepts when interested but also values practical, concrete thinking.",Claude
+Openness,3,Enjoys some variety and creativity in life while not actively seeking constant novelty.,Claude
+Openness,3,Demonstrates flexible thinking that adapts between conventional and innovative approaches as needed.,Claude
+Openness,3,Balances tradition with occasional curiosity for new ideas.,Copilot
+Openness,3,Shows moderate interest in creative or cultural activities.,Copilot
+Openness,3,Can adapt to change but does not actively seek it.,Copilot
+Openness,3,Enjoys both practical and imaginative pursuits.,Copilot
+Openness,3,Has a fair appreciation for novelty without being driven by it.,Copilot
+Openness,3,Balances curiosity for new things with an appreciation for routine and practicality.,Deepseek
+Openness,3,Enjoys occasional adventures and intellectual topics but also values downtime with familiar activities.,Deepseek
+Openness,3,"Willing to consider different perspectives, though not always convinced to change their own view.",Deepseek
+Openness,3,"Has a moderate interest in arts, ideas, or travel, integrating them into a generally conventional life.",Deepseek
+Openness,3,Appreciates creativity and novel experiences in measured doses without needing constant stimulation.,Deepseek
+Openness,3,Balances a preference for stability with an enjoyment of occasional variety.,Gemini
+Openness,3,Is open to most new ideas but does not actively seek out radical change.,Gemini
+Openness,3,Expresses interest in both the practical and the imaginative aspects of life.,Gemini
+Openness,3,"Adaptable to most situations, feeling neither strongly conventional nor strongly rebellious.",Gemini
+Openness,3,Exhibits an average level of intellectual curiosity and artistic interest.,Gemini
+Openness,3,Enjoys some new experiences but balances them with familiar routines and practical concerns.,Grok
+Openness,3,"Shows moderate interest in art, culture, and ideas without feeling a strong need to explore deeply.",Grok
+Openness,3,Can appreciate both conventional and slightly unconventional perspectives depending on the situation.,Grok
+Openness,3,"Occasionally tries new foods, hobbies, or ideas but does not actively seek them out.",Grok
+Openness,3,Has an average level of imagination and curiosity that emerges mainly in familiar contexts.,Grok
+Openness,3,"They balance routine with occasional adventures, enjoying both familiar comforts and moderate novelty.",KimiK2
+Openness,3,"They sample new cuisines, books, or music genres when friends recommend them, keeping an open mind.",KimiK2
+Openness,3,"They contribute practical and creative ideas at work, blending tested solutions with mild experimentation.",KimiK2
+Openness,3,"They follow the news, appreciate art, and occasionally question assumptions without pushing boundaries too far.",KimiK2
+Openness,3,"They enjoy weekend trips, DIY projects, or learning apps, mixing tradition with gentle exploration.",KimiK2
+Openness,3,Balances tradition with occasional openness to new ideas and experiences.,LeChat
+Openness,3,Enjoys some creative activities but also values practicality and routine.,LeChat
+Openness,3,Open to change when necessary but not always eager to seek it out.,LeChat
+Openness,3,Appreciates both structure and some degree of novelty in daily life.,LeChat
+Openness,3,Can adapt to new situations but may not actively pursue them.,LeChat
+Openness,3,Balances a desire for stability with a curiosity about new experiences and ideas.,MetaAI
+Openness,3,"Open to trying new things, but also values familiarity and routine.",MetaAI
+Openness,3,"May enjoy exploring new ideas, but also appreciates practical applications and concrete results.",MetaAI
+Openness,3,"Tends to be adaptable and flexible, but may not always seek out novelty or change.",MetaAI
+Openness,3,"Generally willing to consider different perspectives, but may not always actively seek them out.",MetaAI
+Openness,3,"Balances tradition and curiosity, open to new ideas within reason.",Perplexity
+Openness,3,Shows moderate interest in creative or intellectual experiences.,Perplexity
+Openness,3,Enjoys learning but doesn’t seek novelty constantly.,Perplexity
+Openness,3,Adapts well to new ideas without abandoning practicality.,Perplexity
+Openness,3,"Is moderately flexible, blending imagination with realism.",Perplexity
+Openness,4,Enjoys exploring new concepts and often seeks out novel experiences.,ChatGPT
+Openness,4,Shows strong curiosity and appreciates creative or unconventional ideas.,ChatGPT
+Openness,4,Approaches change with enthusiasm and adaptability.,ChatGPT
+Openness,4,Values imagination and engages readily with abstract thinking.,ChatGPT
+Openness,4,Demonstrates a broad range of interests and a willingness to experiment.,ChatGPT
+Openness,4,"Actively seeks out new experiences and enjoys exploring unfamiliar ideas, cultures, and perspectives.",Claude
+Openness,4,"Shows strong interest in creative and intellectual pursuits, often engaging with art, philosophy, or complex theories.",Claude
+Openness,4,"Embraces change and variety, finding routine or convention somewhat limiting to personal growth.",Claude
+Openness,4,Demonstrates vivid imagination and appreciation for abstract thinking across various domains.,Claude
+Openness,4,Frequently questions traditional methods and explores alternative approaches with genuine enthusiasm.,Claude
+Openness,4,Actively seeks new experiences and ideas.,Copilot
+Openness,4,Enjoys creative and cultural exploration.,Copilot
+Openness,4,Adapts easily to change and innovation.,Copilot
+Openness,4,Shows strong curiosity about abstract concepts.,Copilot
+Openness,4,Values imagination and originality in daily life.,Copilot
+Openness,4,"Frequently seeks out new experiences, ideas, and creative forms of expression.",Deepseek
+Openness,4,Intellectually curious and enjoys entertaining unconventional or complex philosophical ideas.,Deepseek
+Openness,4,Finds routine stifling and actively looks for variety and depth in interests and activities.,Deepseek
+Openness,4,"Drawn to artistic, aesthetic, or theoretical pursuits and enjoys discussing abstract concepts.",Deepseek
+Openness,4,"Embraces change and novelty, often seeing patterns and connections others might overlook.",Deepseek
+Openness,4,"Enjoys exploring a wide array of interests, thoughts, and aesthetic experiences.",Gemini
+Openness,4,Shows a strong curiosity and is eager to learn about diverse subjects.,Gemini
+Openness,4,"Values imagination and novelty, often seeking out non-traditional perspectives.",Gemini
+Openness,4,Generally welcomes change and feels stimulated by complex or abstract discussions.,Gemini
+Openness,4,"Highly imaginative and insightful, though still maintains a connection to reality.",Gemini
+Openness,4,"Frequently seeks out new ideas, cultures, and creative experiences with genuine enthusiasm.",Grok
+Openness,4,"Enjoys abstract thinking, artistic expression, and unconventional solutions to problems.",Grok
+Openness,4,"Often feels bored with strict routines and prefers variety in daily life, work, and leisure.",Grok
+Openness,4,"Shows a strong appreciation for imagination, beauty, and intellectual or philosophical discussions.",Grok
+Openness,4,Readily embraces change and enjoys exploring different perspectives or unusual activities.,Grok
+Openness,4,"They actively seek out new music, international films, and thought-provoking books or podcasts.",KimiK2
+Openness,4,"They love brainstorming sessions, welcome unconventional solutions, and quickly adapt to changing plans.",KimiK2
+Openness,4,"They attend cultural festivals, take up creative hobbies, and enjoy debating philosophy or future trends.",KimiK2
+Openness,4,"They choose careers that encourage innovation, travel off the beaten path, and collect diverse experiences.",KimiK2
+Openness,4,"They question social norms, explore virtual reality or art galleries, and integrate varied influences into daily life.",KimiK2
+Openness,4,"Actively seeks out new experiences, ideas, and creative outlets.",LeChat
+Openness,4,"Enjoys exploring abstract concepts, art, and unconventional approaches.",LeChat
+Openness,4,Values imagination and is often curious about different cultures and perspectives.,LeChat
+Openness,4,Embraces change and is eager to learn and grow from new experiences.,LeChat
+Openness,4,Finds inspiration in novelty and is open to challenging the status quo.,LeChat
+Openness,4,"Enjoys exploring new ideas and experiences, with a curiosity-driven approach to life.",MetaAI
+Openness,4,"Tends to be creative and imaginative, with a love for art, music, and other forms of self-expression.",MetaAI
+Openness,4,"Values individuality and uniqueness, often seeking out unconventional paths and perspectives.",MetaAI
+Openness,4,"May be seen as innovative and forward-thinking, with a focus on possibilities rather than limitations.",MetaAI
+Openness,4,Generally enthusiastic about learning and exploring new concepts and ideas.,MetaAI
+Openness,4,Actively seeks new ideas and cultural experiences.,Perplexity
+Openness,4,Enjoys experimenting with creative and intellectual pursuits.,Perplexity
+Openness,4,Values originality and often questions tradition.,Perplexity
+Openness,4,Is eager to explore new perspectives and experiences.,Perplexity
+Openness,4,"Shows strong curiosity about ideas, art, and possibility.",Perplexity
+Openness,5,Actively seeks novelty and thrives on exploring diverse and unconventional ideas.,ChatGPT
+Openness,5,Shows intense curiosity and a strong drive for creative or intellectual exploration.,ChatGPT
+Openness,5,Embraces change readily and often pursues unique or imaginative paths.,ChatGPT
+Openness,5,Displays rich imagination and a deep appreciation for abstract or artistic concepts.,ChatGPT
+Openness,5,"Consistently seeks out complex, novel, and unconventional experiences.",ChatGPT
+Openness,5,"Constantly seeks intellectual stimulation and novel experiences, thriving on complexity and ambiguity.",Claude
+Openness,5,"Exhibits deep fascination with abstract ideas, artistic expression, and philosophical inquiry as central life interests.",Claude
+Openness,5,Actively challenges conventions and explores unconventional perspectives across multiple areas of life.,Claude
+Openness,5,"Demonstrates exceptional creativity and imagination, often generating original ideas and unique solutions.",Claude
+Openness,5,"Shows intense curiosity about diverse subjects and cultures, constantly expanding their worldview through exploration.",Claude
+Openness,5,Constantly pursues novelty and unconventional ideas.,Copilot
+Openness,5,Highly imaginative and deeply engaged in creative pursuits.,Copilot
+Openness,5,Thrives on change and innovation.,Copilot
+Openness,5,Seeks out diverse cultural and intellectual experiences.,Copilot
+Openness,5,Strongly values originality and abstract thinking.,Copilot
+Openness,5,Possesses a relentless intellectual and imaginative curiosity about the world and its possibilities.,Deepseek
+Openness,5,"Constantly explores radical ideas, avant-garde art, and unconventional lifestyles.",Deepseek
+Openness,5,"Thrives on complexity, abstraction, and novelty, often perceiving reality in highly original ways.",Deepseek
+Openness,5,"Experiences a deep, driving need to create, discover, and challenge established norms and boundaries.",Deepseek
+Openness,5,"Lives in a world of ideas and imagination, where conventionality feels unnecessarily limiting.",Deepseek
+Openness,5,"Extremely creative, intellectual, and constantly driven by a search for new knowledge.",Gemini
+Openness,5,"Actively seeks out intense, novel experiences and is highly comfortable with ambiguity.",Gemini
+Openness,5,"Possesses a very active imagination and an exceptionally broad, non-conventional worldview.",Gemini
+Openness,5,Radically open-minded and values profound emotional and artistic experiences above practicality.,Gemini
+Openness,5,"Thrives on variety and change, easily becoming bored with routines and established methods.",Gemini
+Openness,5,"Constantly craves novel experiences, profound ideas, and creative expression in nearly every area of life.",Grok
+Openness,5,"Has an extremely rich inner world filled with vivid imagination, originality, and intellectual curiosity.",Grok
+Openness,5,"Thrives on complexity, ambiguity, and unconventional thinking while disliking rigid traditions.",Grok
+Openness,5,"Actively pursues artistic, philosophical, or experimental pursuits and feels deeply inspired by beauty and novelty.",Grok
+Openness,5,"Embraces radical change and diversity of thought, often appearing eccentric or visionary to others.",Grok
+Openness,5,"They constantly experiment with avant-garde art, cutting-edge tech, and radical ideas that others find puzzling.",KimiK2
+Openness,5,"They reinvent their lifestyle, career, or creative projects, thriving on abstract theory and cultural fusion.",KimiK2
+Openness,5,"They live for spontaneous global travel, immersive performances, and interdisciplinary research that challenges convention.",KimiK2
+Openness,5,"They question every assumption, blend science with spirituality, and envision future societies with infectious enthusiasm.",KimiK2
+Openness,5,"They pursue multiple artistic or academic passions, invent new concepts, and feel stifled by rigid routines.",KimiK2
+Openness,5,"Thrives on novelty, creativity, and unconventional ideas, often seeking out unique experiences.",LeChat
+Openness,5,"Highly imaginative, with a strong appreciation for art, beauty, and abstract thinking.",LeChat
+Openness,5,"Constantly explores new hobbies, philosophies, and ways of living.",LeChat
+Openness,5,"Easily bored by routine, always looking for the next adventure or intellectual challenge.",LeChat
+Openness,5,"Embraces ambiguity and enjoys complex, thought-provoking activities.",LeChat
+Openness,5,"Embraces novelty and uncertainty, with a passion for exploring the unknown and uncovering new insights.",MetaAI
+Openness,5,"Tends to be highly creative and innovative, with a love for art, philosophy, and abstract concepts.",MetaAI
+Openness,5,"Values intellectual curiosity and exploration, often seeking out new experiences and perspectives.",MetaAI
+Openness,5,"May be seen as visionary and pioneering, with a focus on pushing boundaries and challenging conventions.",MetaAI
+Openness,5,"Generally thrives on complexity and ambiguity, often finding inspiration in the unknown or unexplored.",MetaAI
+Openness,5,Highly imaginative and deeply drawn to novelty and complexity.,Perplexity
+Openness,5,"Constantly pursues new insights, art forms, and creative outlets.",Perplexity
+Openness,5,Exhibits a vivid imagination and broad intellectual curiosity.,Perplexity
+Openness,5,Thrives on unconventional ideas and abstract thought.,Perplexity
+Openness,5,"Fully embraces artistic, philosophical, and innovative experiences.",Perplexity

@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Deepseek",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.784,
+  "macro_precision": 0.7864057971014493,
+  "macro_recall": 0.784,
+  "macro_f1": 0.7831978973407545,
+  "mae": 0.352,
+  "qwk": 0.8024691358024691
+}

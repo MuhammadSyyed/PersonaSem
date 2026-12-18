@@ -1,0 +1,10 @@
+{
+  "held_out_source": "Perplexity",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "trait",
+  "accuracy": 0.984,
+  "macro_precision": 0.9846153846153847,
+  "macro_recall": 0.984,
+  "macro_f1": 0.9838235294117647
+}

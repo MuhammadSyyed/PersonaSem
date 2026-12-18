@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "mpnet",
+  "model": "xgboost",
+  "method": "classification",
+  "artifact": "artifacts/intensity/mpnet_xgboost.joblib",
+  "accuracy": 0.6613756613756614,
+  "macro_precision": 0.6613513513513514,
+  "macro_recall": 0.6625451362293467,
+  "macro_f1": 0.6602304890250391,
+  "mae": 0.4444444444444444,
+  "qwk": 0.7995506496043763
+}

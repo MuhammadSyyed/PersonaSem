@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "tfidf",
+  "model": "linear_svm",
+  "method": "classification",
+  "artifact": "artifacts/intensity/tfidf_linear_svm.joblib",
+  "accuracy": 0.671957671957672,
+  "macro_precision": 0.6759972598136156,
+  "macro_recall": 0.6731316336579495,
+  "macro_f1": 0.673887784498113,
+  "mae": 0.48148148148148145,
+  "qwk": 0.765134031599503
+}

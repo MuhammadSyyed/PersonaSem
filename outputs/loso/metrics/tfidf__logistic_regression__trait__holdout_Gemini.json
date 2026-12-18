@@ -1,0 +1,10 @@
+{
+  "held_out_source": "Gemini",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "trait",
+  "accuracy": 0.928,
+  "macro_precision": 0.9297777777777778,
+  "macro_recall": 0.9279999999999999,
+  "macro_f1": 0.9284521193092623
+}

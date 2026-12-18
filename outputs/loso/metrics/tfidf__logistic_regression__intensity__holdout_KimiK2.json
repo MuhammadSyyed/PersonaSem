@@ -1,0 +1,12 @@
+{
+  "held_out_source": "KimiK2",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.56,
+  "macro_precision": 0.5761060606060606,
+  "macro_recall": 0.5599999999999999,
+  "macro_f1": 0.5392929776512619,
+  "mae": 0.792,
+  "qwk": 0.5688729874776386
+}

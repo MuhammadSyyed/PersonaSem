@@ -1,0 +1,263 @@
+{
+  "trait_classification": [
+    {
+      "representation": "mpnet",
+      "model": "linear_svm",
+      "accuracy": 0.9788359788359788,
+      "macro_precision": 0.9793522267206477,
+      "macro_recall": 0.979217273954116,
+      "macro_f1": 0.9788042095410516
+    },
+    {
+      "representation": "mpnet",
+      "model": "logistic_regression",
+      "accuracy": 0.9788359788359788,
+      "macro_precision": 0.9793522267206477,
+      "macro_recall": 0.979217273954116,
+      "macro_f1": 0.9788042095410516
+    },
+    {
+      "representation": "mpnet",
+      "model": "xgboost",
+      "accuracy": 0.9629629629629629,
+      "macro_precision": 0.9646910364497014,
+      "macro_recall": 0.9636904110588322,
+      "macro_f1": 0.9627789937090586
+    },
+    {
+      "representation": "tfidf",
+      "model": "linear_svm",
+      "accuracy": 0.9629629629629629,
+      "macro_precision": 0.9632630606314818,
+      "macro_recall": 0.9631505999927052,
+      "macro_f1": 0.9628680016048436
+    },
+    {
+      "representation": "tfidf",
+      "model": "logistic_regression",
+      "accuracy": 0.9629629629629629,
+      "macro_precision": 0.9632703553756186,
+      "macro_recall": 0.9632855527592371,
+      "macro_f1": 0.9629408410461042
+    },
+    {
+      "representation": "tfidf",
+      "model": "xgboost",
+      "accuracy": 0.8888888888888888,
+      "macro_precision": 0.8907507507507507,
+      "macro_recall": 0.8888755151913047,
+      "macro_f1": 0.8890003690003689
+    }
+  ],
+  "intensity_prediction": [
+    {
+      "representation": "tfidf",
+      "model": "logistic_regression",
+      "method": "classification",
+      "accuracy": 0.6931216931216931,
+      "macro_f1": 0.6936052098875057,
+      "mae": 0.47619047619047616,
+      "qwk": 0.7603615640508262
+    },
+    {
+      "representation": "tfidf",
+      "model": "linear_svm",
+      "method": "classification",
+      "accuracy": 0.671957671957672,
+      "macro_f1": 0.673887784498113,
+      "mae": 0.48148148148148145,
+      "qwk": 0.765134031599503
+    },
+    {
+      "representation": "tfidf",
+      "model": "xgboost",
+      "method": "classification",
+      "accuracy": 0.5714285714285714,
+      "macro_f1": 0.571164565355695,
+      "mae": 0.8148148148148148,
+      "qwk": 0.45954767337742986
+    },
+    {
+      "representation": "mpnet",
+      "model": "logistic_regression",
+      "method": "classification",
+      "accuracy": 0.6772486772486772,
+      "macro_f1": 0.6740953805601293,
+      "mae": 0.43915343915343913,
+      "qwk": 0.801725142790535
+    },
+    {
+      "representation": "mpnet",
+      "model": "linear_svm",
+      "method": "classification",
+      "accuracy": 0.7142857142857143,
+      "macro_f1": 0.7125040547496687,
+      "mae": 0.3915343915343915,
+      "qwk": 0.8257072337193848
+    },
+    {
+      "representation": "mpnet",
+      "model": "xgboost",
+      "method": "classification",
+      "accuracy": 0.6613756613756614,
+      "macro_f1": 0.6602304890250391,
+      "mae": 0.4444444444444444,
+      "qwk": 0.7995506496043763
+    },
+    {
+      "representation": "mpnet",
+      "model": "coral",
+      "method": "ordinal_coral",
+      "accuracy": 0.746031746031746,
+      "macro_f1": 0.7473590432895406,
+      "mae": 0.2698412698412698,
+      "qwk": 0.9220494489989364
+    }
+  ],
+  "multitask_comparison": [
+    {
+      "setup": "independent",
+      "task": "trait",
+      "accuracy": 0.9788359788359788,
+      "macro_precision": 0.9793522267206477,
+      "macro_recall": 0.979217273954116,
+      "macro_f1": 0.9788042095410516,
+      "mae": NaN,
+      "qwk": NaN
+    },
+    {
+      "setup": "independent",
+      "task": "intensity",
+      "accuracy": 0.7142857142857143,
+      "macro_precision": 0.7189388860044399,
+      "macro_recall": 0.7152210915368811,
+      "macro_f1": 0.7147378340974644,
+      "mae": 0.38095238095238093,
+      "qwk": 0.8351414708608189
+    },
+    {
+      "setup": "shared_multitask",
+      "task": "trait",
+      "accuracy": 0.9841269841269841,
+      "macro_precision": 0.9844804318488528,
+      "macro_recall": 0.9843454790823211,
+      "macro_f1": 0.9840673674357886,
+      "mae": NaN,
+      "qwk": NaN
+    },
+    {
+      "setup": "shared_multitask",
+      "task": "intensity",
+      "accuracy": 0.7354497354497355,
+      "macro_precision": 0.735520951310425,
+      "macro_recall": 0.7358615700720963,
+      "macro_f1": 0.7343593066750962,
+      "mae": 0.32275132275132273,
+      "qwk": 0.8771912663755459
+    }
+  ],
+  "loso_aggregate": [
+    {
+      "representation": "mpnet",
+      "model": "logistic_regression",
+      "task": "intensity",
+      "accuracy_mean": 0.7023999999999999,
+      "accuracy_std": 0.04246619570644134,
+      "macro_f1_mean": 0.6996674117194182,
+      "macro_f1_std": 0.0421749576931659,
+      "mae_mean": 0.45840000000000003,
+      "mae_std": 0.08466824145517085,
+      "qwk_mean": 0.7600716935404419,
+      "qwk_std": 0.058661197820278295,
+      "macro_precision_mean": NaN,
+      "macro_precision_std": NaN,
+      "macro_recall_mean": NaN,
+      "macro_recall_std": NaN
+    },
+    {
+      "representation": "mpnet",
+      "model": "logistic_regression",
+      "task": "trait",
+      "accuracy_mean": 0.976,
+      "accuracy_std": 0.01728197519575431,
+      "macro_f1_mean": 0.975870687359319,
+      "macro_f1_std": 0.017405667788312543,
+      "mae_mean": NaN,
+      "mae_std": NaN,
+      "qwk_mean": NaN,
+      "qwk_std": NaN,
+      "macro_precision_mean": 0.9770962726484467,
+      "macro_precision_std": 0.016248548147699604,
+      "macro_recall_mean": 0.976,
+      "macro_recall_std": 0.01728197519575431
+    },
+    {
+      "representation": "mpnet",
+      "model": "shared_multitask",
+      "task": "intensity",
+      "accuracy_mean": 0.7447999999999999,
+      "accuracy_std": 0.04516832715274916,
+      "macro_f1_mean": 0.7420406416122762,
+      "macro_f1_std": 0.046861734913306995,
+      "mae_mean": 0.33359999999999995,
+      "mae_std": 0.0835692660146194,
+      "qwk_mean": 0.8540803866182254,
+      "qwk_std": 0.05465269921036739,
+      "macro_precision_mean": NaN,
+      "macro_precision_std": NaN,
+      "macro_recall_mean": NaN,
+      "macro_recall_std": NaN
+    },
+    {
+      "representation": "mpnet",
+      "model": "shared_multitask",
+      "task": "trait",
+      "accuracy_mean": 0.976,
+      "accuracy_std": 0.0192296068024746,
+      "macro_f1_mean": 0.9759526644860793,
+      "macro_f1_std": 0.019135094824645146,
+      "mae_mean": NaN,
+      "mae_std": NaN,
+      "qwk_mean": NaN,
+      "qwk_std": NaN,
+      "macro_precision_mean": 0.9779212962962962,
+      "macro_precision_std": 0.01610990145438709,
+      "macro_recall_mean": 0.976,
+      "macro_recall_std": 0.019229606802474628
+    },
+    {
+      "representation": "tfidf",
+      "model": "logistic_regression",
+      "task": "intensity",
+      "accuracy_mean": 0.7056,
+      "accuracy_std": 0.07407383703665778,
+      "macro_f1_mean": 0.7018143004438525,
+      "macro_f1_std": 0.07884140746774713,
+      "mae_mean": 0.4928,
+      "mae_std": 0.15686710582173974,
+      "qwk_mean": 0.7245171729481351,
+      "qwk_std": 0.09308731693859332,
+      "macro_precision_mean": NaN,
+      "macro_precision_std": NaN,
+      "macro_recall_mean": NaN,
+      "macro_recall_std": NaN
+    },
+    {
+      "representation": "tfidf",
+      "model": "logistic_regression",
+      "task": "trait",
+      "accuracy_mean": 0.9432,
+      "accuracy_std": 0.06015683206789103,
+      "macro_f1_mean": 0.9434561522433759,
+      "macro_f1_std": 0.05912080347782466,
+      "mae_mean": NaN,
+      "mae_std": NaN,
+      "qwk_mean": NaN,
+      "qwk_std": NaN,
+      "macro_precision_mean": 0.9476363247863248,
+      "macro_precision_std": 0.05120586567676393,
+      "macro_recall_mean": 0.9431999999999998,
+      "macro_recall_std": 0.06015683206789104
+    }
+  ]
+}

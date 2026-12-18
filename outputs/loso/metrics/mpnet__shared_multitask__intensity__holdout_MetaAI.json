@@ -1,0 +1,12 @@
+{
+  "held_out_source": "MetaAI",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.68,
+  "macro_precision": 0.6995679558373057,
+  "macro_recall": 0.6799999999999999,
+  "macro_f1": 0.6828525827262537,
+  "mae": 0.416,
+  "qwk": 0.7991452991452992
+}

@@ -1,0 +1,33 @@
+{
+  "notebooks": [
+    {
+      "id": "1",
+      "file": "notebooks/1_setup_splits_embeddings.ipynb"
+    },
+    {
+      "id": "2",
+      "file": "notebooks/2_trait_classification.ipynb"
+    },
+    {
+      "id": "3",
+      "file": "notebooks/3_intensity_ordinal.ipynb"
+    },
+    {
+      "id": "4",
+      "file": "notebooks/4_multitask_learning.ipynb"
+    },
+    {
+      "id": "5",
+      "file": "notebooks/5_loso_evaluation.ipynb"
+    },
+    {
+      "id": "6",
+      "file": "notebooks/6_results_figures_inventory.ipynb"
+    }
+  ],
+  "paths": {
+    "outputs": "outputs/",
+    "artifacts": "artifacts/"
+  },
+  "random_seed": 42
+}

@@ -1,0 +1,12 @@
+{
+  "held_out_source": "ChatGPT",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.712,
+  "macro_precision": 0.7365133901303317,
+  "macro_recall": 0.712,
+  "macro_f1": 0.7103613735192682,
+  "mae": 0.392,
+  "qwk": 0.8061002178649237
+}

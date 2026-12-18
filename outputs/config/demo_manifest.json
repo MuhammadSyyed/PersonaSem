@@ -1,0 +1,12 @@
+{
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "label_encoders": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/meta/label_encoders.joblib",
+  "tfidf_vectorizer": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/tfidf/tfidf_vectorizer.joblib",
+  "recommended_demo_models": {
+    "trait_tfidf_logreg": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/trait/tfidf_logistic_regression.joblib",
+    "trait_mpnet_logreg": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/trait/mpnet_logistic_regression.joblib",
+    "intensity_mpnet_logreg": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/intensity/mpnet_logistic_regression.joblib",
+    "intensity_mpnet_coral": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/coral/mpnet_coral.pt",
+    "multitask_shared": "C:/Users/LENOVO/Desktop/AG & RM/Project AGRM/artifacts/multitask/shared_multitask.pt"
+  }
+}

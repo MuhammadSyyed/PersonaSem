@@ -1,0 +1,11 @@
+{
+  "task": "trait",
+  "representation": "tfidf",
+  "model": "xgboost",
+  "artifact": "artifacts/trait/tfidf_xgboost.joblib",
+  "accuracy": 0.8888888888888888,
+  "macro_precision": 0.8907507507507507,
+  "macro_recall": 0.8888755151913047,
+  "macro_f1": 0.8890003690003689,
+  "val_macro_f1_selected": 0.8878177571760846
+}

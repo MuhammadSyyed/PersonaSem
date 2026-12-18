@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Grok",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.672,
+  "macro_precision": 0.7000621712099473,
+  "macro_recall": 0.672,
+  "macro_f1": 0.6698901098901098,
+  "mae": 0.568,
+  "qwk": 0.6762075134168157
+}

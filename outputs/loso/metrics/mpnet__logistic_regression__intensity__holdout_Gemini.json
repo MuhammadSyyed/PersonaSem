@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Gemini",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.68,
+  "macro_precision": 0.688720625681557,
+  "macro_recall": 0.6799999999999999,
+  "macro_f1": 0.6755816968448285,
+  "mae": 0.536,
+  "qwk": 0.718232044198895
+}

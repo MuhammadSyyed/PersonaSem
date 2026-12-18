@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Copilot",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.752,
+  "macro_precision": 0.7576878837748403,
+  "macro_recall": 0.752,
+  "macro_f1": 0.7527173758378216,
+  "mae": 0.32,
+  "qwk": 0.8571428571428572
+}

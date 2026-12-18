@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "method": "classification",
+  "artifact": "artifacts/intensity/mpnet_logistic_regression.joblib",
+  "accuracy": 0.6772486772486772,
+  "macro_precision": 0.6778595317725753,
+  "macro_recall": 0.6786112022954127,
+  "macro_f1": 0.6740953805601293,
+  "mae": 0.43915343915343913,
+  "qwk": 0.801725142790535
+}

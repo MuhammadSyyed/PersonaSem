@@ -1,0 +1,10 @@
+{
+  "held_out_source": "LeChat",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "trait",
+  "accuracy": 0.968,
+  "macro_precision": 0.9692307692307693,
+  "macro_recall": 0.968,
+  "macro_f1": 0.9681372549019608
+}

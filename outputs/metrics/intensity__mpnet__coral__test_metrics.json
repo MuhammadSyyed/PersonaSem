@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "mpnet",
+  "model": "coral",
+  "method": "ordinal_coral",
+  "artifact": "artifacts/coral/mpnet_coral.pt",
+  "accuracy": 0.746031746031746,
+  "macro_precision": 0.7521481221481221,
+  "macro_recall": 0.7465757255230939,
+  "macro_f1": 0.7473590432895406,
+  "mae": 0.2698412698412698,
+  "qwk": 0.9220494489989364
+}

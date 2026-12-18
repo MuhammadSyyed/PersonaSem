@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Copilot",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.808,
+  "macro_precision": 0.8162617012617013,
+  "macro_recall": 0.808,
+  "macro_f1": 0.8091726366405293,
+  "mae": 0.32,
+  "qwk": 0.8204081632653062
+}

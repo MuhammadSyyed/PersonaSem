@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "tfidf",
+  "model": "xgboost",
+  "method": "classification",
+  "artifact": "artifacts/intensity/tfidf_xgboost.joblib",
+  "accuracy": 0.5714285714285714,
+  "macro_precision": 0.5853125902672183,
+  "macro_recall": 0.5708313576734629,
+  "macro_f1": 0.571164565355695,
+  "mae": 0.8148148148148148,
+  "qwk": 0.45954767337742986
+}

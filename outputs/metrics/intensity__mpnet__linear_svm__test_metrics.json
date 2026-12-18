@@ -1,0 +1,13 @@
+{
+  "task": "intensity",
+  "representation": "mpnet",
+  "model": "linear_svm",
+  "method": "classification",
+  "artifact": "artifacts/intensity/mpnet_linear_svm.joblib",
+  "accuracy": 0.7142857142857143,
+  "macro_precision": 0.7133439659755448,
+  "macro_recall": 0.714913496492444,
+  "macro_f1": 0.7125040547496687,
+  "mae": 0.3915343915343915,
+  "qwk": 0.8257072337193848
+}

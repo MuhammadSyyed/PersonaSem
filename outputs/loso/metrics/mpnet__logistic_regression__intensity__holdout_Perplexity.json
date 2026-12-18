@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Perplexity",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.76,
+  "macro_precision": 0.7643864755933721,
+  "macro_recall": 0.76,
+  "macro_f1": 0.7596022931229676,
+  "mae": 0.344,
+  "qwk": 0.8187372708757638
+}

@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+sentence-transformers
+torch
+xgboost
+joblib
+huggingface_hub
+streamlit
+plotly
+notebook
+nbformat
+nbclient
+tqdm
+ipykernel

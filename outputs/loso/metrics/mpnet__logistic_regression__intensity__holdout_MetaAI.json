@@ -1,0 +1,12 @@
+{
+  "held_out_source": "MetaAI",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.664,
+  "macro_precision": 0.6780656838417749,
+  "macro_recall": 0.664,
+  "macro_f1": 0.6644145658263305,
+  "mae": 0.48,
+  "qwk": 0.7531380753138075
+}

@@ -1,0 +1,12 @@
+{
+  "held_out_source": "LeChat",
+  "representation": "mpnet",
+  "model": "shared_multitask",
+  "task": "intensity",
+  "accuracy": 0.744,
+  "macro_precision": 0.7583371066991758,
+  "macro_recall": 0.744,
+  "macro_f1": 0.7379536060612596,
+  "mae": 0.304,
+  "qwk": 0.8816326530612245
+}

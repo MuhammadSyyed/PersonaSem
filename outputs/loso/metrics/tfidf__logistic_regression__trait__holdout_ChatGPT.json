@@ -1,0 +1,10 @@
+{
+  "held_out_source": "ChatGPT",
+  "representation": "tfidf",
+  "model": "logistic_regression",
+  "task": "trait",
+  "accuracy": 0.976,
+  "macro_precision": 0.9774928774928775,
+  "macro_recall": 0.976,
+  "macro_f1": 0.9759711576938468
+}

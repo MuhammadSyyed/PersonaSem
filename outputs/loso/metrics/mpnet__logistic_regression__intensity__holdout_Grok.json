@@ -1,0 +1,12 @@
+{
+  "held_out_source": "Grok",
+  "representation": "mpnet",
+  "model": "logistic_regression",
+  "task": "intensity",
+  "accuracy": 0.768,
+  "macro_precision": 0.7745682387787651,
+  "macro_recall": 0.768,
+  "macro_f1": 0.7622408138290623,
+  "mae": 0.344,
+  "qwk": 0.8360957642725598
+}
